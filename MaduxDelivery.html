@@ -1,0 +1,1745 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#E0356F">
+<meta name="description" content="Madux delivery's — delivery materno 24h para gestantes e mães de bebês até 1 ano.">
+<title>Madux delivery's · Delivery Materno 24h</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E0356F'/%3E%3Cpath d='M32 46S18 37.5 18 27.8A7.6 7.6 0 0 1 32 23a7.6 7.6 0 0 1 14 4.8C46 37.5 32 46 32 46Z' fill='white'/%3E%3C/svg%3E">
+<style>
+:root{
+  --rose:#E0356F; --rose-d:#B01E56; --berry:#8E1443;
+  --pink:#FFD9E6; --pink-s:#FFEAF2; --cream:#FFF6F9; --card:#FFFFFF;
+  --ink:#43112E; --mut:#8A5A72; --line:#F4CFDF; --line-s:#FBE3EE;
+  --violet:#7048E8; --violet-s:#EFEAFE; --peach:#FF9A76; --peach-s:#FFEDE4;
+  --amber:#F59F00; --amber-s:#FFF3D6; --teal:#0CA678; --teal-s:#E2F7EF;
+  --blue:#3B82F6; --blue-s:#E8F1FE; --danger:#C92A2A; --danger-s:#FDEBEB;
+  --ok:#0B8A5C; --ok-s:#E2F6EC;
+  --grad-p:linear-gradient(135deg,#F0447F,#B01E56);
+  --grad-hero:linear-gradient(130deg,#FF7BAC 0%,#E0356F 34%,#8A4FFF 72%,#FFB199 108%);
+  --sh:0 10px 30px -12px rgba(176,30,86,.20);
+  --sh-lg:0 24px 60px -20px rgba(142,20,67,.35);
+  --r:18px; --topH:64px; --tabH:0px; --sideW:264px;
+  --serif:Georgia,'Iowan Old Style','Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Inter','Helvetica Neue',Arial,sans-serif;
+  --sy:0;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-color:#E88BB0 #FFE3EE;scrollbar-width:thin}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+::selection{background:#FFC9DD;color:#6B0F35}
+::-webkit-scrollbar{width:10px;height:8px}
+::-webkit-scrollbar-track{background:#FFE3EE;border-radius:99px}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#F0619A,#C13A78);border-radius:99px;border:2px solid #FFE3EE}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#E0356F,#8E1443)}
+button{font-family:inherit;font-size:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+img,svg{display:block}
+.ic{flex:none}
+b,strong{font-weight:700}
+.num{font-variant-numeric:tabular-nums}
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
+.b1{width:52vw;height:52vw;min-width:420px;min-height:420px;background:radial-gradient(circle,#FFB3CF,#FFD9E6 60%,transparent 70%);top:-14%;left:-10%;animation:drift1 34s ease-in-out infinite alternate;transform:translateY(calc(var(--sy)*-.04px))}
+.b2{width:44vw;height:44vw;min-width:360px;min-height:360px;background:radial-gradient(circle,#D9C6FF,#EFEAFE 60%,transparent 70%);top:22%;right:-12%;animation:drift2 41s ease-in-out infinite alternate}
+.b3{width:40vw;height:40vw;min-width:320px;min-height:320px;background:radial-gradient(circle,#FFD3BC,#FFEDE4 60%,transparent 70%);bottom:-16%;left:24%;animation:drift3 47s ease-in-out infinite alternate}
+@keyframes drift1{to{translate:6% 8%}}
+@keyframes drift2{to{translate:-8% -6%}}
+@keyframes drift3{to{translate:5% -9%}}
+.grain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+.app{position:relative;z-index:1;min-height:100dvh}
+.sidebar{position:fixed;inset:0 auto 0 0;width:var(--sideW);background:rgba(255,255,255,.82);backdrop-filter:blur(14px);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:20px 14px;gap:6px;z-index:40;overflow-y:auto}
+.logo{display:flex;align-items:center;gap:10px;padding:4px 8px 16px}
+.logo-word{font-family:var(--serif);font-style:italic;font-weight:700;font-size:19px;color:var(--berry);letter-spacing:-.3px;line-height:1.1;white-space:nowrap}
+.logo-sub{font-size:9.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);margin-top:3px}
+.snav{display:flex;align-items:center;gap:12px;width:100%;padding:12px 14px;border-radius:14px;font-weight:600;color:var(--mut);position:relative;transition:.18s}
+.snav:hover{background:var(--pink-s);color:var(--berry)}
+.snav.on{background:linear-gradient(135deg,#FFE0EC,#F3E8FF);color:var(--rose-d)}
+.snav.on::before{content:"";position:absolute;left:-14px;top:20%;bottom:20%;width:4px;border-radius:0 4px 4px 0;background:var(--grad-p)}
+.snav .nbadge{margin-left:auto;background:var(--grad-p);color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:99px;display:grid;place-items:center;padding:0 6px}
+.side-phase{margin-top:auto;background:linear-gradient(150deg,#FFF0F6,#F3EBFF);border:1px solid var(--line);border-radius:16px;padding:14px;cursor:pointer;transition:.2s;width:100%;text-align:left}
+.side-phase:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.side-foot{padding:12px 8px 2px;font-size:11.5px;color:var(--mut);display:flex;align-items:center;gap:7px}
+.live-dot{width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 0 rgba(12,166,120,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(12,166,120,0)}100%{box-shadow:0 0 0 0 rgba(12,166,120,0)}}
+.main{margin-left:var(--sideW)}
+.topbar{position:sticky;top:0;z-index:30;height:var(--topH);display:flex;align-items:center;gap:12px;padding:0 22px;background:rgba(255,246,249,.85);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.2s}
+.topbar.scrolled{border-bottom-color:var(--line);box-shadow:0 8px 24px -18px rgba(176,30,86,.35)}
+.tb-logo{display:none;align-items:center;gap:8px;flex:none}
+.tb-logo .logo-word{font-size:17px}
+.search{flex:1;max-width:520px;display:flex;align-items:center;gap:9px;background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:9px 15px;color:var(--mut);transition:.18s;min-width:0}
+.search:focus-within{border-color:var(--rose);box-shadow:0 0 0 4px var(--pink-s);color:var(--rose)}
+.search input{flex:1;border:0;outline:0;background:none;font-size:14px;color:var(--ink);min-width:0}
+.search input::placeholder{color:#C08AA4}
+.phase-chip{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:8px 14px;font-weight:700;font-size:13px;color:var(--berry);transition:.18s;white-space:nowrap}
+.phase-chip:hover{border-color:var(--rose);background:var(--pink-s)}
+.cart-btn{position:relative;width:46px;height:46px;border-radius:16px;background:var(--grad-p);color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px -8px rgba(224,53,111,.6);transition:.18s;flex:none}
+.cart-btn:hover{transform:translateY(-2px)}
+.cart-btn:active{transform:scale(.94)}
+.cart-badge{position:absolute;top:-6px;right:-6px;background:#43112E;color:#FFD9E6;font-size:11px;font-weight:800;min-width:21px;height:21px;border-radius:99px;display:grid;place-items:center;padding:0 5px;border:2px solid var(--cream)}
+.bump{animation:bump .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes bump{35%{transform:scale(1.18) rotate(-4deg)}}
+.view{max-width:1200px;margin:0 auto;padding:24px 22px 90px;animation:viewIn .35s ease both}
+@keyframes viewIn{from{opacity:0;transform:translateY(10px)}}
+.tabbar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom));height:calc(var(--tabH) + env(safe-area-inset-bottom))}
+.tab{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px;border-radius:14px;color:var(--mut);font-size:10.5px;font-weight:700;position:relative;transition:.15s}
+.tab.on{color:var(--rose-d);background:linear-gradient(135deg,#FFE4EF,#F5EDFF)}
+.tab .nbadge{position:absolute;top:2px;right:calc(50% - 20px);background:var(--grad-p);color:#fff;font-size:9.5px;font-weight:800;min-width:16px;height:16px;border-radius:99px;display:grid;place-items:center;padding:0 4px}
+.h-sec{font-family:var(--serif);font-size:clamp(20px,2.6vw,26px);font-weight:700;color:var(--berry);letter-spacing:-.3px}
+.h-sec em{color:var(--rose);font-style:italic}
+.sec{margin-top:30px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.link-more{font-size:13px;font-weight:700;color:var(--rose);display:flex;align-items:center;gap:4px}
+.link-more:hover{color:var(--rose-d)}
+.sub{color:var(--mut);font-size:13.5px}
+[data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.8,.3,1)}
+[data-reveal].in{opacity:1;transform:none}
+.hero{position:relative;border-radius:24px;background:var(--grad-hero);color:#fff;padding:clamp(20px,3.5vw,34px);overflow:hidden;box-shadow:var(--sh-lg);display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 85% -20%,rgba(255,255,255,.35),transparent 60%),radial-gradient(400px 260px at -10% 110%,rgba(142,20,67,.4),transparent 60%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:0;opacity:.08;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.hero-hi{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.hero h1{font-family:var(--serif);font-size:clamp(24px,4vw,38px);line-height:1.12;margin:8px 0 10px;font-weight:700;letter-spacing:-.5px}
+.hero h1 em{font-style:italic;color:#FFE3B8}
+.hero p{max-width:52ch;font-size:14.5px;opacity:.95}
+.hero-cta{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:#fff;color:var(--rose-d);font-weight:800;font-size:14px;padding:12px 20px;border-radius:99px;box-shadow:0 10px 26px -10px rgba(60,5,35,.5);transition:.18s}
+.hero-cta:hover{transform:translateY(-2px);box-shadow:0 16px 32px -10px rgba(60,5,35,.55)}
+.hero-ring{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:120px}
+.ring-wrap{position:relative;width:110px;height:110px;flex:none}
+.ring-wrap svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring-txt{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;line-height:1.05;gap:2px}
+.ring-txt b{display:block;font-size:24px;font-family:var(--serif)}
+.ring-txt span{display:block;font-size:10px;opacity:.9;letter-spacing:.04em}
+.hero-float{position:absolute;font-size:22px;opacity:.85;animation:floaty 5s ease-in-out infinite;z-index:1}
+@keyframes floaty{50%{transform:translateY(-9px) rotate(6deg)}}
+.hero-note{display:inline-flex;align-items:center;gap:7px;margin-top:12px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);padding:7px 13px;border-radius:99px;font-size:12.5px;font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;font-size:14px;padding:11px 18px;border-radius:13px;transition:.16s;border:1.5px solid transparent}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--grad-p);color:#fff;box-shadow:0 10px 22px -10px rgba(224,53,111,.65)}
+.btn-p:hover{transform:translateY(-1px);box-shadow:0 14px 28px -10px rgba(224,53,111,.7)}
+.btn-p:disabled{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
+.btn-s{background:var(--pink-s);color:var(--rose-d);border-color:var(--line)}
+.btn-s:hover{background:#FFDCEA}
+.btn-g{background:#fff;color:var(--mut);border-color:var(--line)}
+.btn-g:hover{color:var(--berry);border-color:#EBB7CD}
+.btn-danger{background:var(--danger-s);color:var(--danger);border-color:#F3C1C1}
+.btn-danger:hover{background:#FADADA}
+.btn-block{width:100%}
+.btn-sm{padding:8px 13px;font-size:13px;border-radius:11px}
+.icon-btn{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#fff;border:1.5px solid var(--line);color:var(--mut);transition:.15s;flex:none}
+.icon-btn:hover{color:var(--rose-d);border-color:var(--rose);background:var(--pink-s)}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:99px;background:#fff;border:1.5px solid var(--line);font-size:13px;font-weight:700;color:var(--mut);transition:.15s;white-space:nowrap}
+.chip:hover{border-color:var(--rose);color:var(--rose-d)}
+.chip.on{background:var(--grad-p);border-color:transparent;color:#fff;box-shadow:0 6px 16px -6px rgba(224,53,111,.55)}
+.chip-row{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:thin}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:800;padding:4px 9px;border-radius:99px;letter-spacing:.02em}
+.tag-fit{background:linear-gradient(135deg,#FFE0EC,#F3E8FF);color:var(--rose-d);border:1px solid #F6C4DA}
+.tag-cat{background:var(--pink-s);color:var(--berry)}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;padding:5px 11px;border-radius:99px}
+.st-express{background:var(--blue-s);color:#1D5FBF}
+.st-scheduled{background:var(--violet-s);color:var(--violet)}
+.st-delivered{background:var(--ok-s);color:var(--ok)}
+.st-cancelled{background:var(--danger-s);color:var(--danger)}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:12.5px;font-weight:800;color:var(--berry)}
+.inp,select.inp,textarea.inp{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14px;outline:0;transition:.15s;width:100%;color:var(--ink)}
+.inp:focus{border-color:var(--rose);box-shadow:0 0 0 4px var(--pink-s)}
+.inp.err{border-color:var(--danger);box-shadow:0 0 0 4px var(--danger-s)}
+textarea.inp{resize:vertical;min-height:64px}
+select.inp{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23B01E56' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:36px}
+.f-err{font-size:12px;color:var(--danger);font-weight:600;display:none}
+.f-err.show{display:block}
+.shake{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-5px)}40%,80%{transform:translateX(5px)}}
+.switch{width:46px;height:26px;border-radius:99px;background:#EFC7D8;position:relative;transition:.2s;flex:none}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(142,20,67,.35);transition:.2s}
+.switch[aria-checked="true"]{background:var(--grad-p)}
+.switch[aria-checked="true"]::after{left:23px}
+.pref-row{display:flex;align-items:center;gap:12px;padding:13px 0;border-bottom:1px dashed var(--line-s)}
+.pref-row:last-child{border-bottom:0}
+.pref-row .t{flex:1}
+.pref-row .t b{font-size:14px;display:block}
+.pref-row .t span{font-size:12.5px;color:var(--mut)}
+.seg{display:flex;background:var(--pink-s);border:1.5px solid var(--line);border-radius:13px;padding:4px;gap:4px}
+.seg label{flex:1;text-align:center;padding:9px 8px;border-radius:10px;font-weight:700;font-size:13.5px;color:var(--mut);cursor:pointer;transition:.15s}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg input:checked+span{color:#fff}
+.seg label:has(input:checked){background:var(--grad-p);color:#fff;box-shadow:0 6px 14px -6px rgba(224,53,111,.5)}
+.radio-card{display:flex;align-items:flex-start;gap:12px;border:1.5px solid var(--line);border-radius:14px;padding:13px 14px;cursor:pointer;transition:.15s;background:#fff}
+.radio-card:hover{border-color:#EBB7CD}
+.radio-card.on{border-color:var(--rose);background:linear-gradient(135deg,#FFF3F8,#F7F1FF);box-shadow:0 0 0 3px var(--pink-s)}
+.radio-card input{accent-color:var(--rose);margin-top:3px;width:16px;height:16px;flex:none}
+.radio-card .rc-t{flex:1}
+.radio-card .rc-t b{font-size:14px;display:flex;align-items:center;gap:7px}
+.radio-card .rc-t span{font-size:12.5px;color:var(--mut)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.qa{display:flex;align-items:center;gap:12px;padding:15px 16px;text-align:left;transition:.18s}
+.qa:hover{transform:translateY(-3px);box-shadow:0 16px 34px -14px rgba(176,30,86,.3)}
+.qa .qe{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:23px;flex:none}
+.qa b{font-size:14px;display:block;color:var(--ink)}
+.qa span{font-size:11.5px;color:var(--mut)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:13px}
+.pcard{padding:10px;display:flex;flex-direction:column;gap:8px;cursor:pointer;transition:.18s;position:relative;animation:cardIn .5s cubic-bezier(.2,.8,.3,1) both;animation-delay:var(--d,0ms)}
+@keyframes cardIn{from{opacity:0;transform:translateY(14px)}}
+@media(hover:hover){.pcard:hover{transform:translateY(-4px);box-shadow:0 18px 38px -14px rgba(176,30,86,.32);border-color:#EBB7CD}}
+.ptile{height:92px;border-radius:13px;display:grid;place-items:center;font-size:42px;position:relative;overflow:hidden}
+.ptile::after{content:"";position:absolute;inset:0;background:radial-gradient(80px 50px at 70% 20%,rgba(255,255,255,.55),transparent 65%)}
+.ptile span{filter:drop-shadow(0 6px 8px rgba(142,20,67,.22));position:relative;z-index:1}
+.pfit{position:absolute;top:8px;left:8px;z-index:2}
+.pname{font-size:13.5px;font-weight:700;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
+.pmeta{font-size:11.5px;color:var(--mut);display:flex;align-items:center;gap:5px}
+.prate{color:var(--amber);font-weight:800;display:inline-flex;align-items:center;gap:3px}
+.pfoot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto}
+.price{font-weight:800;font-size:15px;color:var(--berry)}
+.price small{font-size:10.5px;color:var(--mut);font-weight:600;display:block}
+.add-btn{width:34px;height:34px;border-radius:11px;background:var(--grad-p);color:#fff;display:grid;place-items:center;box-shadow:0 6px 14px -6px rgba(224,53,111,.6);transition:.15s;position:relative}
+.add-btn:hover{transform:scale(1.08)}
+.add-btn:active{transform:scale(.92)}
+.stepper{display:inline-flex;align-items:center;gap:2px;background:#fff;border:1.5px solid var(--rose);border-radius:11px;padding:2px}
+.stepper button{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;color:var(--rose-d);transition:.12s}
+.stepper button:hover{background:var(--pink-s)}
+.stepper .q{min-width:24px;text-align:center;font-weight:800;font-size:13.5px;color:var(--berry)}
+.plus-one{position:absolute;top:-6px;right:2px;font-size:12px;font-weight:800;color:var(--rose);animation:rise .7s ease-out forwards;pointer-events:none;z-index:5}
+@keyframes rise{to{transform:translateY(-22px);opacity:0}}
+.rec-wrap{position:relative}
+.rec-row{display:grid;grid-auto-flow:column;grid-auto-columns:172px;gap:13px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity}
+.rec-row .pcard{scroll-snap-align:start}
+.rec-nav{position:absolute;top:-46px;right:0;display:flex;gap:6px}
+@media(hover:none){.rec-nav{display:none}}
+.partner-row{display:grid;grid-auto-flow:column;grid-auto-columns:min(240px,72vw);gap:12px;overflow-x:auto;padding:4px 2px 12px;scroll-snap-type:x proximity}
+.partner{padding:15px;display:flex;gap:12px;align-items:center;text-align:left;transition:.18s;scroll-snap-align:start}
+.partner:hover{transform:translateY(-3px);box-shadow:0 16px 32px -14px rgba(176,30,86,.3)}
+.partner .pe{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;font-size:24px;flex:none}
+.partner b{font-size:14px;display:block}
+.partner .pm{font-size:11.5px;color:var(--mut);display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,268px),1fr));gap:15px}
+.kcard{overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:.18s;animation:cardIn .5s both;animation-delay:var(--d,0ms)}
+.kcard:hover{transform:translateY(-4px);box-shadow:0 20px 42px -16px rgba(142,20,67,.35)}
+.khead{padding:18px;color:#fff;position:relative;overflow:hidden;min-height:96px}
+.khead::after{content:"";position:absolute;inset:0;background:radial-gradient(140px 80px at 85% 0%,rgba(255,255,255,.35),transparent 60%)}
+.khead .ke{font-size:30px;letter-spacing:4px;position:relative;z-index:1;filter:drop-shadow(0 4px 6px rgba(60,5,35,.3))}
+.khead b{font-family:var(--serif);font-size:19px;display:block;margin-top:8px;position:relative;z-index:1}
+.khead .tag{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.22);color:#fff;border:1px solid rgba(255,255,255,.45);z-index:2}
+.kbody{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.kbody .sub{font-size:12.5px}
+.kitems{font-size:12px;color:var(--mut)}
+.kfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+.save-tag{font-size:11px;font-weight:800;color:var(--ok);background:var(--ok-s);padding:3px 8px;border-radius:99px}
+.track-card{padding:18px;display:grid;grid-template-columns:1.05fr .95fr;gap:20px}
+.map-box{background:linear-gradient(150deg,#FFF1F7,#F6EFFF);border:1px solid var(--line-s);border-radius:15px;padding:10px;position:relative}
+.map-cap{font-size:10.5px;color:var(--mut);text-align:center;padding-top:4px}
+.eta-big{font-family:var(--serif);font-size:24px;color:var(--berry);font-weight:700}
+.bar{height:8px;border-radius:99px;background:var(--pink-s);overflow:hidden;border:1px solid var(--line-s)}
+.bar>i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#F0619A,#8A4FFF);transition:width .4s linear}
+.tl{list-style:none;display:flex;flex-direction:column;gap:0;margin-top:10px}
+.tl li{display:flex;gap:12px;position:relative;padding-bottom:16px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:11px;top:24px;bottom:0;width:2px;background:var(--line)}
+.tl li:last-child::before{display:none}
+.tl .dot{width:24px;height:24px;border-radius:50%;border:2px solid var(--line);background:#fff;display:grid;place-items:center;color:#fff;flex:none;z-index:1;transition:.2s}
+.tl li.done .dot{background:var(--grad-p);border-color:transparent}
+.tl li.done::before{background:#F0A7C4}
+.tl li.act .dot{border-color:var(--rose);box-shadow:0 0 0 4px var(--pink-s);animation:pulse 1.8s infinite}
+.tl li.act .dot::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--rose)}
+.tl b{font-size:13.5px;display:block}
+.tl li:not(.done):not(.act) b{color:var(--mut);font-weight:600}
+.tl span{font-size:11.5px;color:var(--mut)}
+.order-row{display:flex;align-items:center;gap:14px;padding:15px 16px;cursor:pointer;transition:.15s}
+.order-row:hover{border-color:#EBB7CD;box-shadow:0 14px 30px -14px rgba(176,30,86,.28)}
+.oemo{display:flex;font-size:20px}
+.oemo span{margin-left:-6px;filter:drop-shadow(0 2px 3px rgba(142,20,67,.2))}
+.oemo span:first-child{margin-left:0}
+.order-list{display:flex;flex-direction:column;gap:11px}
+.active-banner{display:flex;align-items:center;gap:14px;padding:15px 18px;background:linear-gradient(135deg,#EFF5FF,#F6EFFF);border:1.5px solid #D9E4FB;border-radius:18px;margin-top:18px;flex-wrap:wrap}
+.active-banner .bar{flex:1;min-width:120px}
+.pulse-dot{width:10px;height:10px;border-radius:50%;background:var(--blue);animation:pulse 1.6s infinite;flex:none}
+.cycle-bar{display:flex;height:26px;border-radius:99px;overflow:hidden;border:1px solid var(--line);position:relative}
+.cycle-bar>div{position:relative}
+.cycle-marker{position:absolute;top:-13px;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;transition:left .6s cubic-bezier(.2,.8,.3,1)}
+.cycle-marker .pin{width:26px;height:26px;border-radius:50%;background:#fff;border:2.5px solid var(--rose);display:grid;place-items:center;font-size:12px;box-shadow:0 4px 10px rgba(176,30,86,.35)}
+.cycle-labels{display:flex;justify-content:space-between;font-size:10.5px;color:var(--mut);font-weight:700;margin-top:7px}
+.phase-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:14px}
+.ph-cell{border:1.5px solid var(--line-s);border-radius:12px;padding:9px 10px;font-size:11.5px;font-weight:700;color:var(--mut);text-align:center}
+.ph-cell.on{border-color:var(--rose);background:linear-gradient(135deg,#FFF0F6,#F5EDFF);color:var(--rose-d);box-shadow:0 0 0 3px var(--pink-s)}
+.ph-cell span{display:block;font-size:16px;margin-bottom:2px}
+.scrim{position:fixed;inset:0;z-index:60;background:rgba(64,10,45,.45);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.show{opacity:1;pointer-events:auto}
+.layer{position:fixed;z-index:70;background:var(--cream);display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:transform .3s cubic-bezier(.2,.8,.25,1),opacity .25s}
+.layer.open{opacity:1;pointer-events:auto;transform:none!important}
+.drawer{top:0;right:0;height:100dvh;width:min(432px,100vw);border-left:1px solid var(--line);box-shadow:-24px 0 60px -20px rgba(142,20,67,.4);transform:translateX(105%)}
+.layer-head{display:flex;align-items:center;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.8);backdrop-filter:blur(8px);flex:none}
+.layer-head b{font-family:var(--serif);font-size:19px;color:var(--berry);flex:1}
+.layer-body{flex:1;overflow-y:auto;padding:16px 18px;overscroll-behavior:contain}
+.layer-foot{flex:none;border-top:1px solid var(--line);padding:14px 18px calc(14px + env(safe-area-inset-bottom));background:#fff}
+.modal{top:50%;left:50%;width:min(600px,calc(100vw - 28px));max-height:min(780px,calc(100dvh - 40px));border-radius:22px;border:1px solid var(--line);box-shadow:var(--sh-lg);transform:translate(-50%,-46%) scale(.96)}
+.modal.open{transform:translate(-50%,-50%) scale(1)!important}
+.modal-sm{width:min(430px,calc(100vw - 28px))}
+.free-bar{padding:12px 18px;background:linear-gradient(135deg,#FFF3D6,#FFEDE4);border-bottom:1px solid #F7E3C4;font-size:12.5px;font-weight:700;color:#8A5A00}
+.free-bar .bar{margin-top:7px;height:6px}
+.free-bar .bar>i{background:linear-gradient(90deg,#F59F00,#FF7BAC)}
+.cline{display:flex;gap:11px;padding:12px 0;border-bottom:1px dashed var(--line-s);align-items:center;position:relative}
+.cline.dragging{opacity:.4}
+.cline.drop-hint{box-shadow:0 -3px 0 0 var(--rose)}
+.cline .ctile{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font-size:25px;flex:none}
+.cline .ct{flex:1;min-width:0}
+.cline .ct b{font-size:13.5px;display:block;line-height:1.25}
+.cline .ct span{font-size:11.5px;color:var(--mut)}
+.cline .cp{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.cline .cp .price{font-size:14px}
+.grip{color:#D9A8C0;cursor:grab;display:grid;place-items:center;padding:2px}
+.move-btns{display:flex;flex-direction:column;gap:2px}
+.move-btns button{width:20px;height:16px;display:grid;place-items:center;color:var(--mut);border-radius:5px}
+.move-btns button:hover{background:var(--pink-s);color:var(--rose-d)}
+.tot-row{display:flex;justify-content:space-between;font-size:13.5px;padding:3px 0;color:var(--mut)}
+.tot-row.big{font-size:17px;font-weight:800;color:var(--berry);padding-top:9px;margin-top:7px;border-top:1px solid var(--line)}
+.tot-row.disc{color:var(--ok);font-weight:700}
+.coup-row{display:flex;gap:8px;margin-bottom:10px}
+.coup-row .inp{flex:1;padding:9px 13px;font-size:13px;text-transform:uppercase}
+.coup-applied{display:flex;align-items:center;gap:8px;background:var(--ok-s);border:1px dashed #9EDCC3;color:var(--ok);font-weight:800;font-size:13px;border-radius:11px;padding:9px 13px;margin-bottom:10px}
+.empty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:44px 20px;color:var(--mut)}
+.empty .ee{font-size:52px;filter:drop-shadow(0 8px 12px rgba(176,30,86,.25))}
+.empty b{font-family:var(--serif);font-size:19px;color:var(--berry)}
+.ck-steps{display:flex;gap:6px;padding:14px 18px;border-bottom:1px solid var(--line);background:#fff;flex:none;align-items:center}
+.ck-step{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;color:#C79BB1;flex:1;justify-content:center}
+.ck-step .n{width:24px;height:24px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:11.5px;background:#fff;flex:none}
+.ck-step.on{color:var(--rose-d)}
+.ck-step.on .n{background:var(--grad-p);border-color:transparent;color:#fff}
+.ck-step.done{color:var(--ok)}
+.ck-step.done .n{background:var(--ok-s);border-color:#9EDCC3;color:var(--ok)}
+.ck-sec{margin-bottom:18px}
+.ck-sec>b{font-size:13px;color:var(--berry);display:flex;align-items:center;gap:7px;margin-bottom:9px}
+.pix-box{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.qr{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:10px;flex:none}
+.pix-code{flex:1;min-width:200px}
+.pix-code .code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:10.5px;word-break:break-all;background:var(--pink-s);border:1.5px dashed var(--line);border-radius:11px;padding:10px;color:var(--berry);max-height:74px;overflow:auto}
+.cc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cc-grid .full{grid-column:1/-1}
+.rev-line{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line-s);font-size:13.5px}
+.rev-line .re{font-size:20px}
+.rev-line b{flex:1;font-weight:600}
+.rev-info{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 15px;font-size:13px;display:flex;flex-direction:column;gap:8px}
+.rev-info .ri{display:flex;gap:9px;align-items:flex-start;color:var(--mut)}
+.rev-info .ri b{color:var(--ink);font-weight:700}
+.spin{width:18px;height:18px;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.prof-head{display:flex;align-items:center;gap:16px;padding:20px;flex-wrap:wrap}
+.avatar{width:64px;height:64px;border-radius:50%;background:var(--grad-hero);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:27px;font-weight:700;box-shadow:0 10px 22px -8px rgba(224,53,111,.6);flex:none}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.form-grid .full{grid-column:1/-1}
+.pgrid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.pad{padding:18px}
+.pad>b.tt,.tt{font-family:var(--serif);font-size:18px;color:var(--berry);display:flex;align-items:center;gap:9px;margin-bottom:13px}
+.warn-banner{display:flex;gap:11px;align-items:flex-start;background:var(--amber-s);border:1.5px solid #F2D48A;border-radius:14px;padding:13px 15px;font-size:13px;color:#7A5200}
+.warn-banner b{display:block}
+.cycle-hist{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+.cycle-hist .ch{display:flex;align-items:center;gap:10px;font-size:12.5px;background:#fff;border:1px solid var(--line-s);border-radius:11px;padding:9px 12px;color:var(--mut)}
+.cycle-hist .ch b{color:var(--ink)}
+.pill{position:fixed;z-index:35;right:22px;bottom:22px;display:flex;align-items:center;gap:10px;background:#43112E;color:#FFEAF2;font-size:13px;font-weight:700;padding:12px 17px;border-radius:99px;box-shadow:0 18px 40px -12px rgba(60,5,35,.6);transition:.2s;animation:viewIn .3s both}
+.pill:hover{transform:translateY(-2px)}
+.pill[hidden]{display:none}
+.toasts{position:fixed;z-index:90;top:16px;right:16px;display:flex;flex-direction:column;gap:9px;width:min(340px,calc(100vw - 24px));pointer-events:none}
+.toast{pointer-events:auto;display:flex;align-items:center;gap:11px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--rose);border-radius:14px;padding:12px 14px;box-shadow:var(--sh-lg);font-size:13.5px;font-weight:600;animation:toastIn .35s cubic-bezier(.2,.9,.3,1.2) both}
+.toast.out{animation:toastOut .3s ease both}
+@keyframes toastIn{from{opacity:0;transform:translateX(30px)}}
+@keyframes toastOut{to{opacity:0;transform:translateX(30px)}}
+.toast .ti{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:16px;flex:none;background:var(--pink-s)}
+.toast.ok{border-left-color:var(--ok)}.toast.ok .ti{background:var(--ok-s)}
+.toast.warn{border-left-color:var(--amber)}.toast.warn .ti{background:var(--amber-s)}
+.toast.err{border-left-color:var(--danger)}.toast.err .ti{background:var(--danger-s)}
+.toast .tm{flex:1}
+.toast .ta{color:var(--rose-d);font-weight:800;font-size:12.5px;background:var(--pink-s);padding:7px 11px;border-radius:9px;flex:none}
+.toast .ta:hover{background:#FFDCEA}
+.hearts{position:fixed;inset:0;z-index:95;pointer-events:none;overflow:hidden}
+.hearts span{position:absolute;top:-30px;font-size:20px;animation:fall var(--t,2.6s) cubic-bezier(.3,.4,.6,1) forwards;animation-delay:var(--dl,0s)}
+@keyframes fall{to{transform:translateY(110vh) translateX(var(--sx,20px)) rotate(var(--rot,180deg));opacity:0}}
+.loja-tools{position:sticky;top:var(--topH);z-index:20;background:rgba(255,246,249,.9);backdrop-filter:blur(12px);padding:10px 0 4px;margin:-10px 0 12px}
+.tool-row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.tool-row select.inp{width:auto;padding:8px 36px 8px 13px;font-size:13px;font-weight:700;border-radius:99px}
+.count-line{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.divider{height:1px;background:var(--line-s);margin:14px 0}
+.kv{display:flex;justify-content:space-between;gap:12px;font-size:13px;padding:4px 0}
+.kv span{color:var(--mut)}
+.detail-hero{height:150px;border-radius:16px;display:grid;place-items:center;font-size:66px;margin-bottom:14px;position:relative;overflow:hidden}
+.detail-hero::after{content:"";position:absolute;inset:0;background:radial-gradient(140px 80px at 70% 15%,rgba(255,255,255,.55),transparent 60%)}
+.detail-hero span{filter:drop-shadow(0 10px 14px rgba(142,20,67,.28));position:relative}
+.phase-tags{display:flex;gap:6px;flex-wrap:wrap}
+.footer-note{text-align:center;font-size:11.5px;color:#C79BB1;padding:30px 0 6px}
+.footer-note b{color:var(--rose)}
+.boot-card{max-width:420px;margin:14vh auto;text-align:center;padding:30px 24px;display:flex;flex-direction:column;gap:12px;align-items:center}
+.boot-card b{font-family:var(--serif);font-size:22px;color:var(--berry)}
+.recovery{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:120;background:#fff;border:1.5px solid #F3C1C1;border-left:5px solid var(--danger);border-radius:16px;box-shadow:var(--sh-lg);padding:14px 16px;display:flex;gap:12px;align-items:center;max-width:min(560px,calc(100vw - 24px));font-size:13.5px;flex-wrap:wrap}
+@media(max-width:1079px){
+  :root{--tabH:62px;--topH:60px}
+  .sidebar{display:none}
+  .main{margin-left:0}
+  .tabbar{display:flex}
+  .tb-logo{display:flex}
+  .view{padding:18px 16px calc(var(--tabH) + env(safe-area-inset-bottom) + 80px)}
+  .pill{right:auto;left:14px;bottom:calc(var(--tabH) + env(safe-area-inset-bottom) + 14px)}
+  .toasts{top:auto;bottom:calc(var(--tabH) + env(safe-area-inset-bottom) + 14px);right:12px}
+  .pgrid-2{grid-template-columns:1fr}
+  .recovery{bottom:calc(var(--tabH) + env(safe-area-inset-bottom) + 14px)}
+}
+@media(max-width:760px){
+  .track-card{grid-template-columns:1fr}
+  .quick{grid-template-columns:1fr 1fr}
+  .hero{grid-template-columns:1fr}
+  .hero-ring{flex-direction:row;justify-content:flex-start}
+  .ring-wrap{width:88px;height:88px}
+  .ring-txt b{font-size:19px}
+  .ring-txt span{font-size:8.5px}
+}
+@media(max-width:639px){
+  .drawer{top:auto;bottom:0;left:0;right:0;width:100%;height:min(92dvh,100%);border-left:0;border-top:1px solid var(--line);border-radius:22px 22px 0 0;transform:translateY(105%);box-shadow:0 -24px 60px -20px rgba(142,20,67,.45)}
+  .modal{top:auto;left:0;bottom:0;width:100%;max-height:94dvh;height:94dvh;border-radius:22px 22px 0 0;transform:translateY(105%)}
+  .modal.open{transform:none!important}
+  .modal-sm{height:auto;max-height:80dvh;left:50%;bottom:auto;top:50%;width:min(430px,calc(100vw - 24px));border-radius:20px;transform:translate(-50%,-46%) scale(.96)}
+  .modal-sm.open{transform:translate(-50%,-50%) scale(1)!important}
+  .phase-chip .pc-label{display:none}
+  .phase-chip{padding:8px 11px}
+  .form-grid{grid-template-columns:1fr}
+  .cc-grid{grid-template-columns:1fr 1fr}
+  .ck-step span{display:none}
+  .ck-step.on span{display:inline}
+}
+@media(max-width:620px){.tb-logo .logo-word{display:none}}
+@media(max-width:379px){
+  .pgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .pname{font-size:12.5px}
+  .ptile{height:78px;font-size:36px}
+  .price{font-size:14px}
+  .view{padding-left:12px;padding-right:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  [data-reveal]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="logo" id="logoSide"></div>
+    <button class="snav" data-nav="home" id="sn-home"></button>
+    <button class="snav" data-nav="loja" id="sn-loja"></button>
+    <button class="snav" data-nav="kits" id="sn-kits"></button>
+    <button class="snav" data-nav="pedidos" id="sn-pedidos"></button>
+    <button class="snav" data-nav="perfil" id="sn-perfil"></button>
+    <button class="side-phase" id="sidePhase" data-nav="perfil" aria-label="Ver meu ciclo"></button>
+    <div class="side-foot"><span class="live-dot"></span> Delivery 24h no ar</div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar" id="topbar">
+      <div class="tb-logo" id="logoTop"></div>
+      <form class="search" id="searchForm" role="search">
+        <span id="searchIc"></span>
+        <input id="searchInp" data-inp="search" type="search" placeholder="Buscar produtos, farmácia, enxoval…" autocomplete="off" aria-label="Buscar no catálogo">
+      </form>
+      <button class="phase-chip" id="phaseChip" data-nav="perfil"></button>
+      <button class="cart-btn" data-action="open-cart" aria-label="Abrir sacola" id="cartBtn"><span id="cartIc"></span><span class="cart-badge num" id="cartBadge" hidden>0</span></button>
+    </header>
+    <main id="view" class="view" aria-live="polite">
+      <div class="boot-card card">
+        <span style="font-size:44px">🪺</span>
+        <b>Madux delivery's</b>
+        <span class="sub">Preparando seu ninho de cuidados…</span>
+        <span class="sub" style="font-size:11.5px">Se esta tela não avançar, limpe os dados salvos e recarregue:</span>
+        <button class="btn btn-s btn-sm" onclick="try{localStorage.removeItem('madux_delivery_state')}catch(e){};location.reload()">Limpar dados e recarregar</button>
+      </div>
+    </main>
+  </div>
+
+  <nav class="tabbar" aria-label="Navegação principal">
+    <button class="tab" data-nav="home" id="tb-home"></button>
+    <button class="tab" data-nav="loja" id="tb-loja"></button>
+    <button class="tab" data-nav="kits" id="tb-kits"></button>
+    <button class="tab" data-nav="pedidos" id="tb-pedidos"></button>
+    <button class="tab" data-nav="perfil" id="tb-perfil"></button>
+  </nav>
+</div>
+
+<button class="pill" id="pill" data-action="go-orders" hidden><span class="pulse-dot"></span><span id="pillTxt"></span></button>
+
+<div class="scrim" id="scrim" data-action="close-top"></div>
+
+<section class="layer drawer" id="layer-cart" role="dialog" aria-modal="true" aria-label="Sua sacola" inert aria-hidden="true">
+  <div class="layer-head"><b>Sua sacola 🛍️</b><span class="sub num" id="cartCount"></span><button class="icon-btn" data-action="close-top" aria-label="Fechar" data-autofocus></button></div>
+  <div class="free-bar" id="cartFree"></div>
+  <div class="layer-body" id="cartLines"></div>
+  <div class="layer-foot" id="cartFoot"></div>
+</section>
+
+<section class="layer drawer" id="layer-detail" role="dialog" aria-modal="true" aria-label="Detalhes" inert aria-hidden="true">
+  <div class="layer-head"><b id="detailTitle">Detalhes</b><button class="icon-btn" data-action="close-top" aria-label="Fechar" data-autofocus></button></div>
+  <div class="layer-body" id="detailBody"></div>
+</section>
+
+<section class="layer modal" id="layer-checkout" role="dialog" aria-modal="true" aria-label="Finalizar pedido" inert aria-hidden="true">
+  <div class="layer-head"><b>Finalizar pedido</b><button class="icon-btn" data-action="close-top" aria-label="Fechar"></button></div>
+  <div class="ck-steps" id="ckSteps"></div>
+  <div class="layer-body" id="ckBody"></div>
+  <div class="layer-foot" id="ckFoot"></div>
+</section>
+
+<section class="layer modal modal-sm" id="layer-modal" role="dialog" aria-modal="true" aria-label="Confirmação" inert aria-hidden="true">
+  <div class="layer-body" id="modalBody"></div>
+</section>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+
+<script>
+(function(){'use strict';
+var BRAND="Madux delivery's",COUPON="MADUX10",KEY="madux_delivery_state",SCHEMA=2;
+var $=function(s){return document.querySelector(s)},$$=function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
+var fmt=function(c){return (c/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'})};
+var norm=function(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')};
+var clamp=function(v,a,b){return Math.max(a,Math.min(b,v))};
+var uid=function(){return 'o'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)};
+var DAY=864e5;
+var isDate=function(s){return typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)};
+var iso=function(d){var x=new Date(d);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
+var parseD=function(s){if(!isDate(s))return today();var p=s.split('-').map(Number);return new Date(p[0],p[1]-1,p[2],12)};
+var today=function(){var n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate(),12)};
+var addD=function(d,n){return new Date(d.getTime()+n*DAY)};
+var diffD=function(a,b){return Math.round((a-b)/DAY)};
+var fDate=function(s){return isDate(s)?parseD(s).toLocaleDateString('pt-BR',{day:'2-digit',month:'short'}):'—'};
+var fDateFull=function(s){return isDate(s)?parseD(s).toLocaleDateString('pt-BR',{day:'2-digit',month:'short',year:'numeric'}):'—'};
+var fTime=function(t){return new Date(t).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})};
+var fWhen=function(t){var d=new Date(t);return d.toLocaleDateString('pt-BR',{day:'2-digit',month:'short'})+', '+fTime(t)};
+var relDay=function(t){var d=new Date(t),n=diffD(today(),new Date(d.getFullYear(),d.getMonth(),d.getDate(),12));return n===0?'hoje':n===1?'ontem':'há '+n+' dias'};
+var RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+var IC={
+home:'M3 10.5 12 3l9 7.5M5 9.5V21h14V9.5M9.5 21v-6h5v6',
+store:'M4 7h16l-1.5 13h-13L4 7ZM8 10V7a4 4 0 0 1 8 0v3',
+gift:'M20 12v9H4v-9M2 7h20v5H2zM12 7v14M12 7c-1.5-4-7-4-7-1s5 1 7 1Zm0 0c1.5-4 7-4 7-1s-5 1-7 1Z',
+receipt:'M6 2h12v20l-3-2-3 2-3-2-3 2V2ZM9 7h6M9 11h6M9 15h4',
+user:'M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9ZM4 21c.8-4 4-6 8-6s7.2 2 8 6',
+cart:'M3 4h2l2.6 12.5a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L21 8H6M10 21.3h.01M17 21.3h.01',
+search:'M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm10 2-4.35-4.35',
+x:'M18 6 6 18M6 6l12 12',
+plus:'M12 5v14M5 12h14',minus:'M5 12h14',
+trash:'M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15M10 11v6M14 11v6',
+chevR:'m9 6 6 6-6 6',chevL:'m15 6-6 6 6 6',chevU:'m6 15 6-6 6 6',chevD:'m6 9 6 6 6-6',
+clock:'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-14v6l4 2',
+pin:'M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Zm0-8.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z',
+check:'M4 12.5 9.5 18 20 6',
+cal:'M7 2v4M17 2v4M3 9h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z',
+card:'M2 7a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7Zm0 3h20M6 15h4',
+pix:'M12 2l10 10-10 10L2 12 12 2Zm0 5 5 5-5 5-5-5 5-5Z',
+cash:'M2 6h20v12H2zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM5 9h.01M19 15h.01',
+moon:'M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z',
+heart:'M12 20.5S3.5 15 3.5 8.8A4.6 4.6 0 0 1 12 6a4.6 4.6 0 0 1 8.5 2.8C20.5 15 12 20.5 12 20.5Z',
+undo:'M3 7v6h6M3.5 13a9 9 0 1 0 2.1-6.6L3 9',
+arrowR:'M4 12h16m-6-6 6 6-6 6',
+info:'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm0-14h.01M12 11v6',
+alert:'M12 3 2 21h20L12 3Zm0 7v5m0 3h.01',
+grip:'M9 5h.01M9 12h.01M9 19h.01M15 5h.01M15 12h.01M15 19h.01',
+pen:'M14.5 4.5 19.5 9.5 8 21H3v-5L14.5 4.5ZM12 7l5 5',
+shield:'M12 2 4 5v6c0 5 3.4 8.6 8 11 4.6-2.4 8-6 8-11V5l-8-3Zm-3 9.5 2.2 2.2L15.5 9',
+repeat:'M17 2l4 4-4 4M3 11V9a4 4 0 0 1 4-4h14M7 22l-4-4 4-4M21 13v2a4 4 0 0 1-4 4H3',
+help:'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm-2.5-13a2.5 2.5 0 1 1 3.4 2.3c-.8.3-.9 1-.9 1.7m0 3h.01',
+zap:'M13 2 4 14h6l-1 8 9-12h-6l1-8Z',
+bell:'M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6Zm4 9a2.2 2.2 0 0 0 4 0',
+spark:'M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2Z',
+box:'M21 8 12 3 3 8v8l9 5 9-5V8ZM3 8l9 5 9-5M12 13v8'};
+function icon(n,s){s=s||20;return n==='star'
+ ?'<svg class="ic" width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>'
+ :'<svg class="ic" width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+(IC[n]||IC.info)+'"/></svg>'}
+function logoSVG(s){return '<svg width="'+s+'" height="'+s+'" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="lg'+s+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0447F"/><stop offset="1" stop-color="#8A4FFF"/></linearGradient></defs><path d="M8 30c4 8 28 8 32 0" fill="none" stroke="url(#lg'+s+')" stroke-width="3.4" stroke-linecap="round"/><path d="M6 34c6 9 30 9 36 0" fill="none" stroke="#E0356F" stroke-width="3" stroke-linecap="round" opacity=".55"/><path d="M10 38c6 7 22 7 28 0" fill="none" stroke="#B01E56" stroke-width="2.6" stroke-linecap="round" opacity=".3"/><ellipse cx="24" cy="21" rx="10" ry="12" fill="url(#lg'+s+')"/><path d="M24 27s-5.5-3.6-5.5-7.4a3 3 0 0 1 5.5-1.8 3 3 0 0 1 5.5 1.8C29.5 23.4 24 27 24 27Z" fill="#fff"/><path d="M35 12c3-1 5-4 5-4s-4 0-6 2" fill="none" stroke="#0CA678" stroke-width="2.4" stroke-linecap="round"/></svg>'}
+
+var CATS={
+alimentacao:{label:'Alimentação',e:'🍲',g:'linear-gradient(140deg,#FFE3D0,#FFD1E0)'},
+farmacia:{label:'Farmácia 24h',e:'💊',g:'linear-gradient(140deg,#DFF6EE,#D8F0FF)'},
+mercado:{label:'Mercado',e:'🛒',g:'linear-gradient(140deg,#FFF1CF,#FFE9D6)'},
+higiene:{label:'Higiene',e:'🧴',g:'linear-gradient(140deg,#E4EEFF,#F0E7FF)'},
+maternidade:{label:'Maternidade & Bebê',e:'🧸',g:'linear-gradient(140deg,#EFE4FF,#FFE4F0)'}};
+var PARTNERS=[
+{id:'P1',name:'Cantinho da Nutri',type:'Restaurante',e:'🍲',rating:4.9,eta:'30–45 min',g:'linear-gradient(140deg,#FFE3D0,#FFD1E0)'},
+{id:'P2',name:'Farmácia Aurora 24h',type:'Farmácia',e:'💊',rating:4.8,eta:'20–35 min',g:'linear-gradient(140deg,#DFF6EE,#D8F0FF)'},
+{id:'P3',name:'Mercado Pomar',type:'Mercado',e:'🛒',rating:4.7,eta:'35–60 min',g:'linear-gradient(140deg,#FFF1CF,#FFE9D6)'},
+{id:'P4',name:'Madux Bebê & Cia',type:'Maternidade',e:'🧸',rating:4.9,eta:'40–75 min',g:'linear-gradient(140deg,#EFE4FF,#FFE4F0)'},
+{id:'P5',name:'Empório Mãe Terra',type:'Mercado natural',e:'🌿',rating:4.8,eta:'30–55 min',g:'linear-gradient(140deg,#E2F7EF,#FFF3D6)'}];
+var PH={g1:'1º trimestre',g2:'2º trimestre',g3:'3º trimestre',b0:'0–3 meses',b4:'4–6 meses',b7:'7–9 meses',b10:'10–12 meses'};
+function P(id,name,e,price,cat,pt,phases,tag,desc,rating){return{id:id,name:name,e:e,price:price,cat:cat,pt:pt,phases:phases,tag:tag,desc:desc,rating:rating}}
+var PRODUCTS=[
+P('p01','Caldo de legumes com gengibre','🍲',2490,'alimentacao','P1',['g1','g2'],'Anti-enjoo','Caldo morno e leve, com toque de gengibre para acalmar o estômago sensível do início da gestação.',4.8),
+P('p02','Bowl de ferro & vitamina C','🥗',3290,'alimentacao','P1',['g2','g3','b0'],'Rico em ferro','Feijão, couve, laranja e arroz integral: combinação pensada para favorecer a absorção de ferro.',4.9),
+P('p03','Sopa cremosa de abóbora com frango','🍜',2750,'alimentacao','P1',['g1','g2','g3'],'Conforto morno','Cremosa, sem pimenta e com frango desfiado. Aquece e sustenta sem pesar.',4.7),
+P('p04','Mingau de aveia, banana & tâmara','🥣',1890,'alimentacao','P1',['g3','b0','b4'],'Energia & lactação','Aveia e tâmara: energia de digestão fácil, queridinho das lactantes.',4.8),
+P('p05','Marmita pós-parto recovery','🍱',3490,'alimentacao','P1',['b0','b4'],'Recuperação','Arroz, lentilha e beterraba com azeite extra virgem. Feita para os dias de pouco tempo e muito colo.',4.9),
+P('p06','Cookies de lactação (6 un)','🍪',1650,'alimentacao','P1',['b0','b4','b7'],'Aveia & castanhas','Cookies integrais com aveia, castanhas e linhaça. Perfeitos para a madrugada de amamentação.',4.6),
+P('p07','Salada de frutas com iogurte','🍨',1490,'alimentacao','P1',['g1','g2','g3','b4'],'Fibras & cálcio','Mamão, ameixa e banana com iogurte natural: fibras amigas do intestino na gestação.',4.7),
+P('p08','Ácido fólico 400 mcg · 60 caps','💊',3990,'farmacia','P2',['g1','g2','g3'],'Uso gestante','Suplemento essencial do pré-natal. Dose diária recomendada para gestantes.',4.9),
+P('p09','Ferro quelato + vitamina C · 30 comp','🧪',4490,'farmacia','P2',['g2','g3','b0'],'Sem sabor metálico','Ferro de alta absorção com vitamina C, gentil com o estômago.',4.8),
+P('p10','Multivitamínico prenatal · 30 caps','🩺',5990,'farmacia','P2',['g1','g2','g3'],'Completo da gestação','Folato, ferro, iodo e DHA em uma cápsula diária para acompanhar todo o pré-natal.',4.8),
+P('p11','Vitamina D3 gotas 200 UI','🌞',2990,'farmacia','P2',['b0','b4','b7','b10'],'Desde o 1º dia','Suplementação diária recomendada pelo pediatra desde o nascimento.',4.9),
+P('p12','Simeticona gotas infantil','💧',2190,'farmacia','P2',['b0','b4'],'Alívio das cólicas','Gotas antigases para os dias de cólica. Use conforme orientação do pediatra.',4.7),
+P('p13','Soro fisiológico 0,9% · 500 ml','🧴',890,'farmacia','P2',['g1','g2','g3','b0','b4','b7','b10'],'Coringa do cuidado','Para higiene nasal do bebê e mil outros usos do dia a dia.',4.8),
+P('p14','Termômetro digital flexível','🌡️',3290,'farmacia','P2',['b0','b4','b7','b10'],'Leitura em 10 s','Ponta flexível e leitura rápida — porque medir temperatura de bebê dormindo é um esporte.',4.8),
+P('p15','Banana prata (1 kg)','🍌',690,'mercado','P3',['g1','g2','g3','b4'],'Potássio & energia','Madura no ponto, doce e prática para lanches a qualquer hora.',4.7),
+P('p16','Abacate maduro (un)','🥑',590,'mercado','P5',['g2','b4','b7'],'Boas gorduras','Cremoso, pronto para amassar — ótima primeira fruta do bebê.',4.8),
+P('p17','Aveia em flocos 500 g','🌾',950,'mercado','P5',['g3','b0','b4'],'Fibras & lactação','Flocos finos para mingaus, vitaminas e cookies de madrugada.',4.8),
+P('p18','Iogurte natural integral 170 g','🥛',490,'mercado','P3',['g1','g2','g3','b4','b7'],'Cálcio & probióticos','Só leite e fermento. Cálcio e probióticos sem açúcar adicionado.',4.7),
+P('p19','Água de coco 1 L','🥥',1290,'mercado','P3',['g1','g2','g3'],'Hidratação natural','Geladinha, 100% integral: hidratação para os dias de enjoo e calor.',4.8),
+P('p20','Cenoura orgânica 500 g','🥕',790,'mercado','P5',['b4','b7'],'Primeiras papinhas','Orgânica e doce, perfeita para o purê da introdução alimentar.',4.8),
+P('p21','Fralda RN (P) · 36 un','🧷',3990,'higiene','P4',['b0'],'Toque de algodão','Absorção delicada com toque de algodão para a pele do recém-nascido.',4.9),
+P('p22','Fralda M · 44 un','🧷',4490,'higiene','P4',['b4','b7'],'12 h de absorção','Ajuste flexível e barreiras antivazamento para noites mais longas.',4.8),
+P('p23','Lenços 96% água · 4 pacotes','🧻',2990,'higiene','P4',['b0','b4','b7','b10'],'Sem perfume','96% água, sem perfume e sem álcool: os mais gentis com a pele.',4.9),
+P('p24','Sabonete líquido neutro bebê 400 ml','🧴',2490,'higiene','P4',['b0','b4','b7','b10'],'pH fisiológico','Da cabeça aos pés, com pH fisiológico e glicerina. Sem lágrimas.',4.8),
+P('p25','Óleo de amêndoas 200 ml','🌰',3490,'higiene','P5',['g2','g3'],'Elasticidade da pele','Massagem diária da barriga para hidratar e cuidar da elasticidade da pele.',4.7),
+P('p26','Almofada de amamentação','🤱',8990,'maternidade','P4',['g3','b0','b4'],'Apoio ergonômico','Sustenta o bebê na altura certa e alivia braços e lombar em cada mamada.',4.9),
+P('p27','Mala maternidade · essentials','🧳',12990,'maternidade','P4',['g3'],'Pronta p/ 37ª sem','Kit higiene + essenciais da mãe e do bebê, já no necessaire. É só fechar a mala.',4.9),
+P('p28','Naninha de algodão orgânico','🧸',3990,'maternidade','P4',['b0','b4'],'Hipoalergênica','Algodão orgânico certificado, lavável na máquina. Companheira oficial das sonecas.',4.8),
+P('p29','Mordedor de silicone 0m+','🦷',2290,'maternidade','P4',['b4','b7'],'Alívio da dentição','Silicone alimentar, pode ir à geladeira para aliviar a gengiva coçando.',4.7),
+P('p30','Babador de silicone com bolso','🥄',1990,'maternidade','P4',['b4','b7','b10'],'À prova de papinha','Impermeável, com bolso cata-migalhas. Lava em 10 segundos.',4.8),
+P('p31','Tapete de atividades dobrável','🧩',14990,'maternidade','P4',['b4','b7','b10'],'Tummy time','Acolchoado, dobrável e com texturas para estimular o tempo de bruços.',4.8),
+P('p32','Andador-push de madeira','👟',15990,'maternidade','P4',['b10'],'Primeiros passos','Estável, com regulagem de resistência para os primeiros passinhos com apoio.',4.9),
+P('p33','Chupeta ortodôntica fase 1 · 2 un','🍼',2490,'maternidade','P4',['b0','b4'],'Bico ortodôntico','Silicone simétrico que respeita o céu da boca. 0–6 meses.',4.7),
+P('p34','Bolsa térmica de mamadeira','👜',4990,'maternidade','P4',['b4','b7','b10'],'4 h de temperatura','Mantém a temperatura por até 4 h nos passeios e nas madrugadas fora de casa.',4.7)];
+var FALLBACK_PT={id:'?',name:'Parceiro local',type:'Parceiro',e:'🏪',rating:4.8,eta:'30–60 min',g:'linear-gradient(140deg,#FFE3D0,#FFD1E0)'};
+function prod(id){for(var i=0;i<PRODUCTS.length;i++)if(PRODUCTS[i].id===id)return PRODUCTS[i];return null}
+function partner(id){for(var i=0;i<PARTNERS.length;i++)if(PARTNERS[i].id===id)return PARTNERS[i];return FALLBACK_PT}
+function catOf(c){return CATS[c]||CATS.mercado}
+function K(id,name,e,phases,hue,desc,items){var sum=0;items.forEach(function(i){var p=prod(i);if(p)sum+=p.price});var price=Math.floor(sum*.88/100)*100+90;return{id:id,name:name,e:e,phases:phases,hue:hue,desc:desc,items:items,price:price,sum:sum,save:sum-price}}
+var KITS=[
+K('k1','Kit Primeiro Trimestre','🌱',['g1'],'linear-gradient(130deg,#F0447F,#8A4FFF)','Enjoo sob controle, hidratação e ácido fólico em dia.',['p01','p08','p19','p15']),
+K('k2','Kit Energia & Ferro','💪',['g2'],'linear-gradient(130deg,#F59F00,#FF7BAC)','Para o 2º trimestre: ferro em alta e energia estável.',['p02','p09','p18','p17']),
+K('k3','Kit Reta Final & Mala','🧳',['g3'],'linear-gradient(130deg,#8A4FFF,#E0356F)','Mala pronta, amamentação apoiada e lanchinho de madrugada.',['p27','p26','p04']),
+K('k4','Kit Noites Calmas','🌙',['b0'],'linear-gradient(130deg,#3B82F6,#8A4FFF)','O básico do recém-nascido para noites (um pouco) mais tranquilas.',['p21','p23','p28','p12','p33']),
+K('k5','Kit Introdução Alimentar','🥄',['b4'],'linear-gradient(130deg,#0CA678,#F59F00)','Tudo para as primeiras papinhas: frutas, babador e mordedor.',['p20','p16','p30','p29']),
+K('k6','Kit Primeiros Passos','👟',['b10'],'linear-gradient(130deg,#FF9A76,#E0356F)','Estímulo, segurança e fraldas para a fase mais aventureira.',['p32','p31','p22','p11'])];
+function kit(id){for(var i=0;i<KITS.length;i++)if(KITS[i].id===id)return KITS[i];return null}
+var SIZES=[[4,'uma semente de papoula','🌱'],[6,'uma lentilha','🥣'],[8,'uma uvinha','🍇'],[10,'um morango','🍓'],[12,'um limão','🍋'],[14,'um pêssego','🍑'],[16,'um abacate','🥑'],[18,'uma batata-doce','🍠'],[20,'uma banana','🍌'],[22,'uma cenoura','🥕'],[24,'uma espiga de milho','🌽'],[26,'um pé de alface','🥬'],[28,'uma berinjela','🍆'],[30,'um coco','🥥'],[32,'um maço de couve','🥬'],[34,'um melão','🍈'],[36,'uma alface romana','🥬'],[38,'uma abóbora','🎃'],[40,'uma melancia','🍉']];
+var MILES=[['mundo novo: muito colo e sonecas','👶'],['primeiros sorrisos de derreter','😊'],['sustentando a cabeça','💪'],['descobrindo as próprias mãos','🖐️'],['rolando e agarrando brinquedos','🔄'],['sentando com apoio','🧸'],['começando a introdução alimentar','🥄'],['sentando sem apoio','🧸'],['engatinhando por aí','👣'],['ficando em pé com apoio','🧍'],['primeiros passinhos com apoio','👟'],['quase dizendo “mamãe”','💬'],['completando 1 aninho!','🎂']];
+var SLOTS=['08:00–10:00','10:00–12:00','12:00–14:00','14:00–16:00','16:00–18:00','18:00–20:00','20:00–22:00'];
+var STAGES=['Confirmado','Em preparo','A caminho','Entregue'];
+var FLOW=48000,B1=6000,B2=24000;
+
+var state,tick=null,stack=[],confirmCb=null,couponDraft='',dQty=1,detailCtx=null,dragIdx=null,toastN=0,recoveryShown=false;
+var toastCb={},pathCache={},ck=null,io=null,searchT=null,scrollRaf=null;
+
+function seed(){
+  var t=today(),now=Date.now();
+  var prof={name:'Maria José',phone:'(11) 98877-1234',address:'Rua das Acácias, 128 · Jardim Primavera',mode:'gest',dueDate:iso(addD(t,56)),birthDate:null,joined:iso(addD(t,-120))};
+  function snap(id,qty){var p=prod(id);return{kind:'p',id:id,name:p.name,e:p.e,price:p.price,qty:qty}}
+  function mk(code,daysAgo,items,pay,mins){
+    var placed=now-daysAgo*DAY-36e5*5,sub=0;
+    items.forEach(function(i){sub+=i.price*i.qty});
+    var fee=sub>=12000?0:790;
+    return{id:uid(),code:code,items:items,subtotal:sub,discount:0,fee:fee,total:sub+fee,placedAt:placed,status:'delivered',stage:3,
+      stageAt:{0:placed,1:placed+7*6e4,2:placed+15*6e4,3:placed+mins*6e4},deliveredAt:placed+mins*6e4,
+      flowStart:null,schedule:null,address:prof.address,silent:true,noContact:false,pay:pay,cancelledAt:null};
+  }
+  var k4=kit('k4');
+  var o1=mk('MD-1041',2,[{kind:'k',id:'k4',name:k4.name,e:k4.e,price:k4.price,qty:1,contents:k4.items.map(function(i){return prod(i).name})},snap('p11',1)],{method:'pix',detail:'Pix aprovado'},41);
+  var o2=mk('MD-1036',6,[snap('p02',1),snap('p19',2),snap('p18',2)],{method:'card',detail:'Cartão final 4321'},38);
+  var o3=mk('MD-1029',12,[snap('p08',1),snap('p15',2),snap('p01',1)],{method:'pix',detail:'Pix aprovado'},44);
+  return{v:SCHEMA,view:'home',profile:prof,cycles:[],prefs:{silent:true,notifs:true,recs:true},cart:[],coupon:null,
+    orders:[o1,o2,o3],nextNo:1042,filters:{cat:'all',pt:'all',fit:false,sort:'rel',q:''},orderFilter:'all',oq:'',kfilter:'all',welcomed:false};
+}
+function normOrder(o){
+  if(!o||typeof o!=='object')return null;
+  var items=Array.isArray(o.items)?o.items.filter(function(i){return i&&typeof i.name==='string'}).map(function(i){
+    var it={kind:i.kind==='k'?'k':'p',id:String(i.id||''),name:i.name,e:String(i.e||'📦'),price:Math.max(0,parseInt(i.price,10)||0),qty:clamp(parseInt(i.qty,10)||1,1,99)};
+    if(Array.isArray(i.contents))it.contents=i.contents.filter(function(x){return typeof x==='string'});
+    return it;
+  }):[];
+  var status=['express','scheduled','delivered','cancelled'].indexOf(o.status)>=0?o.status:'delivered';
+  var placedAt=Number.isFinite(o.placedAt)?o.placedAt:Date.now();
+  var schedule=(o.schedule&&isDate(o.schedule.date))?{date:o.schedule.date,slot:String(o.schedule.slot||SLOTS[0])}:null;
+  if(status==='scheduled'&&!schedule)status='express';
+  var flowStart=Number.isFinite(o.flowStart)?o.flowStart:(status==='express'?placedAt:null);
+  var pay=(o.pay&&typeof o.pay==='object')?o.pay:{};
+  return{id:String(o.id||uid()),code:String(o.code||'MD-0000'),items:items,
+    subtotal:Math.max(0,parseInt(o.subtotal,10)||0),discount:Math.max(0,parseInt(o.discount,10)||0),
+    fee:Math.max(0,parseInt(o.fee,10)||0),total:Math.max(0,parseInt(o.total,10)||0),
+    placedAt:placedAt,status:status,stage:clamp(parseInt(o.stage,10)||0,0,3),
+    stageAt:(o.stageAt&&typeof o.stageAt==='object')?o.stageAt:{0:placedAt},
+    flowStart:flowStart,schedule:schedule,address:String(o.address||'—'),
+    silent:!!o.silent,noContact:!!o.noContact,
+    deliveredAt:Number.isFinite(o.deliveredAt)?o.deliveredAt:null,
+    cancelledAt:Number.isFinite(o.cancelledAt)?o.cancelledAt:null,
+    prevStatus:o.prevStatus,
+    pay:{method:['pix','card','cash'].indexOf(pay.method)>=0?pay.method:'pix',detail:String(pay.detail||'Pix aprovado')}};
+}
+function sanitize(s){
+  var d=seed();
+  if(!s||typeof s!=='object')return d;
+  var out={};for(var k in d)out[k]=d[k];
+  out.v=SCHEMA;
+  var pf=(s.profile&&typeof s.profile==='object')?s.profile:{};
+  out.profile={
+    name:(typeof pf.name==='string'&&pf.name.trim())?pf.name:d.profile.name,
+    phone:(typeof pf.phone==='string'&&pf.phone)?pf.phone:d.profile.phone,
+    address:(typeof pf.address==='string'&&pf.address)?pf.address:d.profile.address,
+    mode:pf.mode==='baby'?'baby':'gest',
+    dueDate:isDate(pf.dueDate)?pf.dueDate:null,
+    birthDate:isDate(pf.birthDate)?pf.birthDate:null,
+    joined:isDate(pf.joined)?pf.joined:d.profile.joined
+  };
+  if(out.profile.mode==='gest'&&!out.profile.dueDate)out.profile.dueDate=d.profile.dueDate;
+  if(out.profile.mode==='baby'&&!out.profile.birthDate)out.profile.birthDate=iso(today());
+  var pr=(s.prefs&&typeof s.prefs==='object')?s.prefs:{};
+  out.prefs={silent:typeof pr.silent==='boolean'?pr.silent:true,notifs:typeof pr.notifs==='boolean'?pr.notifs:true,recs:typeof pr.recs==='boolean'?pr.recs:true};
+  out.cart=Array.isArray(s.cart)?s.cart.filter(function(l){
+    return l&&(l.kind==='p'?!!prod(l.id):l.kind==='k'&&!!kit(l.id));
+  }).map(function(l){return{kind:l.kind,id:l.id,qty:clamp(parseInt(l.qty,10)||1,1,99)}}):[];
+  out.coupon=(s.coupon===COUPON||s.coupon==='FRETEGRATIS')?s.coupon:null;
+  out.orders=Array.isArray(s.orders)?s.orders.map(normOrder).filter(Boolean):d.orders;
+  out.cycles=Array.isArray(s.cycles)?s.cycles.filter(function(c){return c&&typeof c.label==='string'}):[];
+  out.nextNo=Number.isFinite(s.nextNo)?Math.max(1000,Math.floor(s.nextNo)):d.nextNo;
+  var f=(s.filters&&typeof s.filters==='object')?s.filters:{};
+  out.filters={
+    cat:(f.cat==='all'||CATS[f.cat])?f.cat:'all',
+    pt:(f.pt==='all'||PARTNERS.some(function(p){return p.id===f.pt}))?f.pt:'all',
+    fit:!!f.fit,
+    sort:['rel','priceAsc','priceDesc','rating'].indexOf(f.sort)>=0?f.sort:'rel',
+    q:''
+  };
+  out.view=['home','loja','kits','pedidos','perfil'].indexOf(s.view)>=0?s.view:'home';
+  out.orderFilter=['all','express','scheduled','delivered','cancelled'].indexOf(s.orderFilter)>=0?s.orderFilter:'all';
+  out.kfilter=s.kfilter==='fit'?'fit':'all';
+  out.oq=typeof s.oq==='string'?s.oq:'';
+  out.welcomed=!!s.welcomed;
+  return out;
+}
+function load(){
+  try{var raw=localStorage.getItem(KEY);if(!raw)return null;var s=JSON.parse(raw);if(!s||s.v!==SCHEMA)return null;return sanitize(s)}catch(e){return null}
+}
+function save(){try{var cp={};for(var k in state)cp[k]=state[k];cp.filters={};for(var f in state.filters)cp.filters[f]=state.filters[f];cp.filters.q='';localStorage.setItem(KEY,JSON.stringify(cp))}catch(e){}}
+
+function getPhase(pf){
+  pf=pf||state.profile;var t=today();
+  if(pf.mode==='gest'&&isDate(pf.dueDate)){
+    var left=diffD(parseD(pf.dueDate),t),elapsed=280-left,week=clamp(Math.floor(elapsed/7),1,42);
+    var key=week<=13?'g1':week<=27?'g2':'g3';
+    var sz=SIZES[0];for(var i=0;i<SIZES.length;i++){if(SIZES[i][0]<=week)sz=SIZES[i]}
+    return{mode:'gest',key:key,week:week,daysLeft:left,label:PH[key],short:week+'ª sem',e:'🤰',
+      detail:'Seu bebê tem o tamanho de '+sz[1]+' '+sz[2],sizeE:sz[2],
+      progress:clamp(elapsed/645,0,1),pastDue:left<0,expired:false,
+      expiresAt:iso(addD(parseD(pf.dueDate),365))};
+  }
+  if(pf.mode==='baby'&&isDate(pf.birthDate)){
+    var age=diffD(t,parseD(pf.birthDate)),m=clamp(Math.floor(age/30.44),0,12);
+    var key2=m<=3?'b0':m<=6?'b4':m<=9?'b7':'b10';var mi=MILES[m];
+    return{mode:'baby',key:key2,months:m,ageDays:age,label:PH[key2],short:m+(m===1?' mês':' meses'),e:'👶',
+      detail:'Fase de '+mi[0]+' '+mi[1],sizeE:mi[1],
+      progress:clamp((280+age)/645,0,1),expired:age>365,pastDue:false,
+      expiresAt:iso(addD(parseD(pf.birthDate),365))};
+  }
+  return{mode:null,key:null,label:'—',short:'—',e:'💗',detail:'Complete seu cadastro',progress:0,expired:false,pastDue:false,expiresAt:null};
+}
+function fits(x){var ph=getPhase();return !!(ph.key&&x.phases&&x.phases.indexOf(ph.key)>=0)}
+
+function cartLines(){
+  var out=[];
+  state.cart.forEach(function(l){
+    if(l.kind==='p'){var p=prod(l.id);if(p)out.push({kind:l.kind,id:l.id,qty:l.qty,name:p.name,e:p.e,unit:p.price,cat:p.cat,sub:p.tag})}
+    else{var k=kit(l.id);if(k)out.push({kind:l.kind,id:l.id,qty:l.qty,name:k.name,e:k.e,unit:k.price,cat:'maternidade',sub:k.items.length+' itens · kit',contents:k.items.map(function(i){var p=prod(i);return p?p.name:''}).filter(Boolean)})}
+  });
+  return out;
+}
+function totals(){
+  var sub=0;cartLines().forEach(function(l){sub+=l.unit*l.qty});
+  var discount=state.coupon===COUPON?Math.round(sub*.10):0;
+  var free=sub-discount>=12000||state.coupon==='FRETEGRATIS';
+  var fee=sub===0||free?0:790;
+  return{sub:sub,discount:discount,fee:fee,total:sub-discount+fee,free:free};
+}
+function lineQty(kind,id){for(var i=0;i<state.cart.length;i++){var l=state.cart[i];if(l.kind===kind&&l.id===id)return l.qty}return 0}
+function addToCart(kind,id,qty){
+  qty=qty||1;
+  if(kind==='p'&&!prod(id))return;
+  if(kind==='k'&&!kit(id))return;
+  var l=null;for(var i=0;i<state.cart.length;i++){if(state.cart[i].kind===kind&&state.cart[i].id===id){l=state.cart[i];break}}
+  if(l)l.qty=clamp(l.qty+qty,1,99);else state.cart.push({kind:kind,id:id,qty:clamp(qty,1,99)});
+  save();afterCart();bumpCart();
+}
+function setLineQty(kind,id,qty){
+  var i=-1;for(var j=0;j<state.cart.length;j++){if(state.cart[j].kind===kind&&state.cart[j].id===id){i=j;break}}
+  if(i<0)return;
+  if(qty<=0){var rm=state.cart.splice(i,1)[0];save();afterCart();
+    toast('Item removido da sacola','warn','🗑️',{label:'Desfazer',cb:function(){state.cart.splice(clamp(i,0,state.cart.length),0,rm);save();afterCart()}});
+  }else{state.cart[i].qty=clamp(qty,1,99);save();afterCart()}
+}
+function afterCart(){renderBadges();refreshControls();if(isOpen('cart'))renderCart()}
+function bumpCart(){var b=$('#cartBtn');if(!b)return;b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump')}
+function flyPlus(btn){if(!btn||RM)return;var s=document.createElement('span');s.className='plus-one';s.textContent='+1';btn.appendChild(s);setTimeout(function(){s.remove()},750)}
+
+function stepperHTML(kind,id){
+  var q=lineQty(kind,id);
+  if(!q)return '<button class="add-btn" data-action="add" data-kind="'+kind+'" data-id="'+id+'" aria-label="Adicionar à sacola">'+icon('plus',18)+'</button>';
+  return '<span class="stepper"><button data-action="dec" data-kind="'+kind+'" data-id="'+id+'" aria-label="Diminuir">'+icon('minus',15)+'</button><span class="q num">'+q+'</span><button data-action="inc" data-kind="'+kind+'" data-id="'+id+'" aria-label="Aumentar">'+icon('plus',15)+'</button></span>';
+}
+function refreshControls(){$$('[data-ctrl]').forEach(function(el){var p=el.dataset.ctrl.split(':');el.innerHTML=stepperHTML(p[0],p[1])})}
+function pcardHTML(p,i){
+  var pt=partner(p.pt),fit=state.prefs.recs&&fits(p),c=catOf(p.cat);
+  return '<article class="pcard card" data-action="open-product" data-id="'+p.id+'" style="--d:'+Math.min(i*35,350)+'ms" tabindex="0" role="button" aria-label="'+esc(p.name)+'">'
+    +'<div class="ptile" style="background:'+c.g+'"><span>'+p.e+'</span>'+(fit?'<span class="pfit tag tag-fit">💗 sua fase</span>':'')+'</div>'
+    +'<div class="pname">'+esc(p.name)+'</div>'
+    +'<div class="pmeta"><span class="prate">'+icon('star',12)+' '+p.rating.toFixed(1)+'</span>· '+esc(pt.name)+'</div>'
+    +'<div class="pfoot"><span class="price num">'+fmt(p.price)+'</span><span data-ctrl="p:'+p.id+'">'+stepperHTML('p',p.id)+'</span></div>'
+    +'</article>';
+}
+function kcardHTML(k,i){
+  var fit=state.prefs.recs&&fits(k);
+  var ems=k.items.slice(0,4).map(function(x){var p=prod(x);return p?p.e:'📦'}).join('');
+  return '<article class="kcard card" data-action="open-kit" data-id="'+k.id+'" style="--d:'+Math.min(i*45,360)+'ms" tabindex="0" role="button" aria-label="'+esc(k.name)+'">'
+    +'<div class="khead" style="background:'+k.hue+'">'+(fit?'<span class="tag">💗 sua fase</span>':'')+'<div class="ke">'+ems+'</div><b>'+esc(k.name)+'</b></div>'
+    +'<div class="kbody"><span class="sub">'+esc(k.desc)+'</span>'
+    +'<span class="kitems">'+k.items.length+' itens · '+(PH[k.phases[0]]||'')+'</span>'
+    +'<div class="kfoot"><span><span class="price num">'+fmt(k.price)+'</span> <span class="save-tag">−'+fmt(k.save)+'</span></span>'
+    +'<button class="btn btn-p btn-sm" data-action="add" data-kind="k" data-id="'+k.id+'">'+icon('plus',15)+' Kit</button></div>'
+    +'</div></article>';
+}
+function ringHTML(p){
+  var r=47,c=2*Math.PI*r,off=c*(1-clamp(p,0,1));
+  return '<div class="ring-wrap"><svg viewBox="0 0 110 110" aria-hidden="true"><circle cx="55" cy="55" r="'+r+'" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="8"/><circle cx="55" cy="55" r="'+r+'" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-dasharray="'+c.toFixed(2)+'" stroke-dashoffset="'+off.toFixed(2)+'"/></svg><div class="ring-txt"><b class="num">'+Math.round(p*100)+'%</b><span>do ciclo</span></div></div>';
+}
+function cycleBarHTML(ph){
+  var segs=[['g1','#FFC9DD',91],['g2','#FF9EC0',98],['g3','#F0619A',91],['b0','#C9B8F5',92],['b4','#A98BF0',91],['b7','#FFB199',92],['b10','#FFC46B',90]];
+  var acc=0,pos=null,html='';
+  segs.forEach(function(sg){var w=sg[2]/645*100;html+='<div style="width:'+w+'%;background:'+sg[1]+'" title="'+(PH[sg[0]]||'')+'"></div>';if(ph.key===sg[0])pos=acc+w/2;acc+=w});
+  return '<div style="position:relative;padding-top:16px"><div class="cycle-bar">'+html+(pos!==null?'<div class="cycle-marker" style="left:'+pos+'%"><div class="pin">💗</div></div>':'')+'</div>'
+    +'<div class="cycle-labels"><span>🤰 gestação · 40 sem</span><span>👶 1º ano do bebê</span></div></div>';
+}
+
+function greet(){var h=new Date().getHours();return h<12?'Bom dia':h<18?'Boa tarde':'Boa noite'}
+function activeOrders(){return state.orders.filter(function(o){return o.status==='express'||o.status==='scheduled'})}
+function etaText(o){
+  var e=Date.now()-o.flowStart,rem=Math.max(0,FLOW-e);
+  var mins=Math.max(1,Math.ceil(rem/FLOW*42));
+  return o.stage===0?'confirmado · ~'+mins+' min':o.stage===1?'preparando · ~'+mins+' min':'chega em ~'+mins+' min';
+}
+function stagesHTML(o){
+  var html='<ol class="tl">';
+  STAGES.forEach(function(s,i){
+    var done=o.status==='delivered'||i<o.stage,act=o.status==='express'&&i===o.stage;
+    var t=o.stageAt&&o.stageAt[i];
+    html+='<li class="'+(done?'done':'')+' '+(act?'act':'')+'"><span class="dot">'+(done?icon('check',13):'')+'</span><span><b>'+s+'</b><span>'+(t?fTime(t):act?'agora…':'—')+'</span></span></li>';
+  });
+  return html+'</ol>';
+}
+function mapHTML(o){
+  return '<div class="map-box"><svg viewBox="0 0 320 132" width="100%" aria-hidden="true">'
+    +'<defs><linearGradient id="rg-'+o.id+'" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F0619A"/><stop offset="1" stop-color="#8A4FFF"/></linearGradient></defs>'
+    +'<circle cx="52" cy="34" r="14" fill="#FFE0EC"/><circle cx="250" cy="98" r="18" fill="#EFE4FF"/><circle cx="160" cy="20" r="8" fill="#FFEDE4"/>'
+    +'<path d="M26 96 C 90 30, 150 118, 208 62 S 292 44, 296 40" fill="none" stroke="#F3C6DA" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round" data-route="'+o.id+'"/>'
+    +'<path d="M26 96 C 90 30, 150 118, 208 62 S 292 44, 296 40" fill="none" stroke="url(#rg-'+o.id+')" stroke-width="4" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100" data-prog="'+o.id+'"/>'
+    +'<text x="14" y="118" font-size="17">🏪</text><text x="286" y="30" font-size="17">🏠</text>'
+    +'<circle cx="296" cy="40" r="12" fill="none" stroke="#E0356F" stroke-width="2" opacity=".5"><animate attributeName="r" values="8;16" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0" dur="1.6s" repeatCount="indefinite"/></circle>'
+    +'<g data-dot="'+o.id+'" transform="translate(26,96)"><circle r="11" fill="#fff" stroke="#E0356F" stroke-width="2"/><text font-size="12" text-anchor="middle" dy=".35em">🛵</text></g>'
+    +'</svg><div class="map-cap">acompanhamento em tempo real · simulação acelerada (48 s ≈ 42 min)</div></div>';
+}
+function trackInnerHTML(o){
+  var sched=o.status==='scheduled';
+  var actions=sched
+    ?'<button class="btn btn-p btn-sm" data-action="anticipate" data-id="'+o.id+'">'+icon('zap',15)+' Entregar agora</button><button class="btn btn-danger btn-sm" data-action="cancel-order" data-id="'+o.id+'">Cancelar</button>'
+    :o.stage<2?'<button class="btn btn-danger btn-sm" data-action="cancel-order" data-id="'+o.id+'">Cancelar</button>':'<span class="tag tag-fit">quase lá! 💗</span>';
+  return mapHTML(o)
+    +'<div><div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">'
+    +'<span class="eta-big num" data-eta="'+o.id+'">'+(sched?'Agendado':etaText(o))+'</span>'
+    +'<span class="status '+(sched?'st-scheduled':'st-express')+'">'+(sched?icon('cal',13):icon('zap',13))+' '+(sched?'Agendado':STAGES[o.stage])+'</span></div>'
+    +(sched?'<p class="sub" style="margin:6px 0 10px">'+icon('cal',13)+' entrega '+fDateFull(o.schedule.date)+' · '+esc(o.schedule.slot)+'<br>O preparo começa 40 min antes do horário.</p>'
+      :'<div class="bar" style="margin:10px 0 4px"><i data-bar="'+o.id+'" style="width:0%"></i></div>')
+    +stagesHTML(o)
+    +'<div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">'+actions
+    +'<button class="btn btn-g btn-sm" data-action="help-order">'+icon('help',15)+' Ajuda</button></div></div>';
+}
+function simpleTrackHTML(o){
+  return '<span class="eta-big num" data-eta="'+o.id+'">'+etaText(o)+'</span>'
+    +'<div class="bar" style="margin:10px 0"><i data-bar="'+o.id+'" style="width:0%"></i></div>'+stagesHTML(o);
+}
+function homeActiveHTML(o){
+  var sched=o.status==='scheduled';
+  return '<div class="active-banner"><span class="pulse-dot" style="'+(sched?'background:var(--violet)':'')+'"></span>'
+    +'<span style="min-width:150px"><b style="font-size:14px">'+esc(o.code)+' · '+(sched?'Agendado':STAGES[o.stage])+'</b><br>'
+    +'<span class="sub num" '+(sched?'':'data-eta="'+o.id+'"')+'>'+(sched?fDate(o.schedule.date)+' · '+esc(o.schedule.slot):etaText(o))+'</span></span>'
+    +(sched?'':'<span class="bar"><i data-bar="'+o.id+'" style="width:0%"></i></span>')
+    +'<button class="btn btn-p btn-sm" data-nav="pedidos">'+icon('pin',15)+' Acompanhar</button></div>';
+}
+function orderRowHTML(o){
+  var st={express:['st-express','Em andamento'],scheduled:['st-scheduled','Agendado'],delivered:['st-delivered','Entregue'],cancelled:['st-cancelled','Cancelado']}[o.status]||['st-delivered','Entregue'];
+  var n=0;o.items.forEach(function(i){n+=i.qty});
+  return '<div class="order-row card" data-action="open-order" data-id="'+o.id+'" tabindex="0" role="button" aria-label="Pedido '+esc(o.code)+'">'
+    +'<span class="oemo">'+o.items.slice(0,4).map(function(i){return '<span>'+i.e+'</span>'}).join('')+'</span>'
+    +'<span style="flex:1;min-width:120px"><b style="font-size:14px" class="num">'+esc(o.code)+'</b><br>'
+    +'<span class="sub">'+relDay(o.deliveredAt||o.cancelledAt||o.placedAt)+' · '+n+' item(ns)'+(o.schedule?' · '+fDate(o.schedule.date):'')+'</span></span>'
+    +'<span style="text-align:right"><span class="status '+st[0]+'">'+st[1]+'</span><br><b class="num" style="font-size:14px">'+fmt(o.total)+'</b></span>'
+    +'<button class="icon-btn" data-action="reorder" data-id="'+o.id+'" aria-label="Comprar novamente" title="Comprar novamente">'+icon('repeat',17)+'</button></div>';
+}
+
+function vHome(){
+  var ph=getPhase(),first=state.profile.name.split(' ')[0];
+  var recs=(state.prefs.recs&&ph.key?PRODUCTS.filter(function(p){return p.phases.indexOf(ph.key)>=0}):PRODUCTS.slice().sort(function(a,b){return b.rating-a.rating})).slice(0,10);
+  var kitsFit=KITS.slice().sort(function(a,b){return (fits(b)?1:0)-(fits(a)?1:0)}).slice(0,2);
+  var act=activeOrders();
+  var last=null;for(var i=0;i<state.orders.length;i++){if(state.orders[i].status==='delivered'){last=state.orders[i];break}}
+  var heroMsg=ph.expired
+    ?'Seu ciclo chegou ao fim — o bebê passou de 1 ano. Que tal começar um novo capítulo? 🌱'
+    :ph.pastDue?'A data prevista passou. Quando o bebê nascer, atualize seu cadastro para continuarmos juntas. 💗'
+    :ph.detail;
+  var html=''
+  +'<section class="hero">'
+  +'<span class="hero-float" style="top:14px;right:26%">💗</span>'
+  +'<span class="hero-float" style="bottom:16px;right:12%;animation-delay:1.2s">✨</span>'
+  +'<span class="hero-float" style="top:40%;right:34%;animation-delay:.6s;font-size:16px">🍼</span>'
+  +'<div><div class="hero-hi">'+greet()+', '+esc(first)+' · '+new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'})+'</div>'
+  +'<h1>'+(ph.mode==='gest'?'Semana '+ph.week+' — <em>'+ph.label+'</em>':ph.mode==='baby'?ph.short+' de pura <em>descoberta</em>':'Bem-vinda ao <em>'+BRAND+'</em>')+'</h1>'
+  +'<p>'+esc(heroMsg)+'</p>'
+  +(ph.expired?'<button class="hero-cta" data-nav="perfil">'+icon('spark',17)+' Iniciar novo ciclo</button>'
+    :'<button class="hero-cta" data-action="hero-kits">'+icon('gift',17)+' Ver kits da minha fase</button>')
+  +(ph.pastDue?'<div><button class="hero-note" data-nav="perfil">'+icon('info',15)+' Atualizar cadastro '+icon('arrowR',14)+'</button></div>':'')
+  +'</div>'
+  +'<div class="hero-ring">'+ringHTML(ph.progress)+'<div style="text-align:center;font-size:12px;font-weight:700;opacity:.95">'+ph.e+' '+esc(ph.label)+'<br><span style="font-weight:500;opacity:.85">'+(ph.mode==='gest'&&ph.daysLeft>=0?'faltam ~'+ph.daysLeft+' dias':ph.mode==='baby'?'ciclo ativo até '+fDate(ph.expiresAt):'')+'</span></div></div>'
+  +'</section>';
+  if(act.length)html+='<div id="homeActive" data-reveal>'+homeActiveHTML(act[0])+'</div>';
+  html+='<section class="sec" data-reveal><div class="quick">'
+  +'<button class="qa card" data-action="quick" data-q="farmacia"><span class="qe" style="background:'+CATS.farmacia.g+'">💊</span><span><b>Farmácia 24h</b><span>entrega em ~25 min</span></span></button>'
+  +'<button class="qa card" data-action="quick" data-q="comer"><span class="qe" style="background:'+CATS.alimentacao.g+'">🍲</span><span><b>Comer agora</b><span>comida de verdade</span></span></button>'
+  +'<button class="qa card" data-action="quick" data-q="enxoval"><span class="qe" style="background:'+CATS.maternidade.g+'">🧳</span><span><b>Enxoval</b><span>mala & amamentação</span></span></button>'
+  +'<button class="qa card" data-action="quick" data-q="fraldas"><span class="qe" style="background:'+CATS.higiene.g+'">🧷</span><span><b>Repor fraldas</b><span>antes de acabar</span></span></button>'
+  +'</div></section>'
+  +'<section class="sec" data-reveal><div class="sec-head"><h2 class="h-sec">'+(state.prefs.recs&&ph.key?'Para <em>sua fase</em>':'Mais <em>amados</em>')+' 💗</h2>'
+  +'<div class="rec-nav"><button class="icon-btn" data-action="rec-scroll" data-dir="-1" aria-label="Anterior">'+icon('chevL',18)+'</button><button class="icon-btn" data-action="rec-scroll" data-dir="1" aria-label="Próximo">'+icon('chevR',18)+'</button></div></div>'
+  +'<div class="rec-wrap"><div class="rec-row" id="recRow">'+recs.map(function(p,i){return pcardHTML(p,i)}).join('')+'</div></div></section>'
+  +'<section class="sec" data-reveal><div class="sec-head"><h2 class="h-sec">Kits por <em>fase</em></h2><button class="link-more" data-nav="kits">todos os kits '+icon('arrowR',15)+'</button></div>'
+  +'<div class="kgrid">'+kitsFit.map(function(k,i){return kcardHTML(k,i)}).join('')+'</div></section>'
+  +'<section class="sec" data-reveal><div class="sec-head"><h2 class="h-sec">Parceiros <em>24h</em></h2><span class="sub">restaurantes · farmácias · mercados</span></div>'
+  +'<div class="partner-row">'+PARTNERS.map(function(p){return '<button class="partner card" data-action="partner-filter" data-id="'+p.id+'"><span class="pe" style="background:'+p.g+'">'+p.e+'</span><span><b>'+esc(p.name)+'</b><span class="pm"><span class="prate">'+icon('star',12)+' '+p.rating+'</span><span>'+icon('clock',12)+' '+p.eta+'</span><span>'+p.type+'</span></span></span></button>'}).join('')+'</div></section>';
+  if(last){
+    html+='<section class="sec" data-reveal><div class="sec-head"><h2 class="h-sec">Comprar <em>novamente</em></h2><span class="sub">último pedido · '+relDay(last.deliveredAt)+'</span></div>'
+    +'<div class="card pad" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">'
+    +'<span class="oemo">'+last.items.slice(0,4).map(function(i){return '<span>'+i.e+'</span>'}).join('')+'</span>'
+    +'<span style="flex:1;min-width:140px"><b style="font-size:14px">'+esc(last.items[0]?last.items[0].name:'Pedido')+(last.items.length>1?' + '+(last.items.length-1)+' item(ns)':'')+'</b><br><span class="sub num">'+esc(last.code)+' · '+fmt(last.total)+'</span></span>'
+    +'<button class="btn btn-s" data-action="reorder" data-id="'+last.id+'">'+icon('repeat',16)+' Repor tudo</button></div></section>';
+  }
+  html+='<section class="sec" data-reveal><div class="sec-head"><h2 class="h-sec">Seu <em>ciclo</em> de maternidade</h2><button class="link-more" data-nav="perfil">gerenciar '+icon('arrowR',15)+'</button></div>'
+  +'<div class="card pad">'+cycleBarHTML(ph)
+  +'<div class="phase-grid">'+Object.keys(PH).map(function(k){return '<div class="ph-cell '+(ph.key===k?'on':'')+'"><span>'+(k[0]==='g'?'🤰':'👶')+'</span>'+PH[k]+'</div>'}).join('')+'</div>'
+  +(ph.expired?'<div class="warn-banner" style="margin-top:14px">'+icon('alert',18)+'<span><b>Ciclo expirado</b>Seu bebê completou 1 ano. Inicie um novo ciclo em Perfil para voltar a receber sugestões personalizadas.</span></div>':'')
+  +'</div></section>'
+  +'<div class="footer-note">'+BRAND+' · delivery materno <b>24 horas</b> · demonstração com dados fictícios</div>';
+  return html;
+}
+function lojaResults(){
+  var f=state.filters,ph=getPhase(),list=PRODUCTS.slice();
+  if(f.cat!=='all')list=list.filter(function(p){return p.cat===f.cat});
+  if(f.pt!=='all')list=list.filter(function(p){return p.pt===f.pt});
+  if(f.fit&&ph.key)list=list.filter(function(p){return p.phases.indexOf(ph.key)>=0});
+  if(f.q){var q=norm(f.q);list=list.filter(function(p){return norm(p.name+' '+p.tag+' '+partner(p.pt).name+' '+catOf(p.cat).label).indexOf(q)>=0})}
+  function fitV(p){return ph.key&&p.phases.indexOf(ph.key)>=0?0:1}
+  if(f.sort==='priceAsc')list.sort(function(a,b){return a.price-b.price});
+  else if(f.sort==='priceDesc')list.sort(function(a,b){return b.price-a.price});
+  else if(f.sort==='rating')list.sort(function(a,b){return b.rating-a.rating});
+  else list.sort(function(a,b){return fitV(a)-fitV(b)||b.rating-a.rating});
+  return list;
+}
+function vLoja(){
+  var f=state.filters,ph=getPhase();
+  var hasFilter=f.cat!=='all'||f.pt!=='all'||f.fit||f.q||f.sort!=='rel';
+  return '<div class="sec-head" style="margin-bottom:6px"><h2 class="h-sec">Loja <em>24h</em></h2><span class="sub">entrega rápida, cuidado de verdade</span></div>'
+  +'<div class="loja-tools"><div class="chip-row" role="tablist" aria-label="Categorias">'
+  +'<button class="chip '+(f.cat==='all'?'on':'')+'" data-action="cat" data-id="all">✨ Tudo</button>'
+  +Object.keys(CATS).map(function(id){return '<button class="chip '+(f.cat===id?'on':'')+'" data-action="cat" data-id="'+id+'">'+CATS[id].e+' '+CATS[id].label+'</button>'}).join('')
+  +'</div><div class="tool-row">'
+  +'<button class="chip '+(f.fit?'on':'')+'" data-action="fit" '+(ph.key?'':'title="Atualize seu ciclo"')+'>💗 Minha fase</button>'
+  +'<select class="inp" data-inp="partner" aria-label="Filtrar por parceiro"><option value="all">🏪 Todos os parceiros</option>'
+  +PARTNERS.map(function(p){return '<option value="'+p.id+'" '+(f.pt===p.id?'selected':'')+'>'+p.e+' '+esc(p.name)+'</option>'}).join('')+'</select>'
+  +'<select class="inp" data-inp="sort" aria-label="Ordenar">'
+  +'<option value="rel" '+(f.sort==='rel'?'selected':'')+'>↕ Relevância</option>'
+  +'<option value="priceAsc" '+(f.sort==='priceAsc'?'selected':'')+'>$ Menor preço</option>'
+  +'<option value="priceDesc" '+(f.sort==='priceDesc'?'selected':'')+'>$ Maior preço</option>'
+  +'<option value="rating" '+(f.sort==='rating'?'selected':'')+'>★ Avaliação</option></select>'
+  +(hasFilter?'<button class="chip" data-action="clear-filters">'+icon('x',14)+' Limpar</button>':'')
+  +'</div></div>'
+  +'<div class="count-line"><span class="sub num" id="lojaCount"></span>'+(f.q?'<span class="sub">buscando por “<b>'+esc(f.q)+'</b>”</span>':'')+'</div>'
+  +'<div id="lojaGrid"></div>';
+}
+function renderLojaResults(){
+  var g=$('#lojaGrid');if(!g)return;
+  var list=lojaResults(),c=$('#lojaCount');
+  if(c)c.textContent=list.length+(list.length===1?' produto':' produtos')+' · entrega 24h';
+  g.innerHTML=list.length?'<div class="pgrid">'+list.map(function(p,i){return pcardHTML(p,i)}).join('')+'</div>'
+   :'<div class="empty card"><span class="ee">🔍</span><b>Nada por aqui…</b><span class="sub">Tente outra busca ou remova os filtros.</span><button class="btn btn-s" data-action="clear-filters">'+icon('undo',16)+' Limpar filtros</button></div>';
+}
+function vKits(){
+  var list=state.kfilter==='fit'?KITS.filter(fits):KITS.slice().sort(function(a,b){return (fits(b)?1:0)-(fits(a)?1:0)});
+  return '<div class="sec-head"><h2 class="h-sec">Kits por <em>fase</em> 🎁</h2><span class="sub">curadoria que acompanha seu ciclo</span></div>'
+  +'<div class="chip-row"><button class="chip '+(state.kfilter==='all'?'on':'')+'" data-action="kfilter" data-id="all">Todos</button>'
+  +'<button class="chip '+(state.kfilter==='fit'?'on':'')+'" data-action="kfilter" data-id="fit">💗 Da minha fase</button></div>'
+  +(list.length?'<div class="kgrid">'+list.map(function(k,i){return kcardHTML(k,i)}).join('')+'</div>'
+   :'<div class="empty card"><span class="ee">🎁</span><b>Nenhum kit para esta fase</b><span class="sub">Veja todos os kits ou atualize seu ciclo.</span><button class="btn btn-s" data-action="kfilter" data-id="all">Ver todos</button></div>')
+  +'<div class="footer-note">cada kit economiza em média <b>12%</b> vs. itens avulsos</div>';
+}
+function vPedidos(){
+  var act=activeOrders();
+  var chips=[['all','Todos'],['express','Em andamento'],['scheduled','Agendados'],['delivered','Entregues'],['cancelled','Cancelados']];
+  var html='<div class="sec-head"><h2 class="h-sec">Seus <em>pedidos</em></h2><span class="sub">'+state.orders.length+' no histórico</span></div>';
+  if(act.length){
+    html+='<div class="order-list" style="margin-bottom:20px">'+act.map(function(o){
+      return '<div class="card" style="padding:16px"><div style="display:flex;justify-content:space-between;gap:10px;margin-bottom:12px;flex-wrap:wrap"><b class="num">'+esc(o.code)+'</b><span class="sub">'+esc(o.address)+'</span></div><div class="track-card" style="padding:0" data-track="'+o.id+'">'+trackInnerHTML(o)+'</div></div>';
+    }).join('')+'</div>';
+  }
+  html+='<div class="chip-row">'+chips.map(function(c){return '<button class="chip '+(state.orderFilter===c[0]?'on':'')+'" data-action="ofilter" data-id="'+c[0]+'">'+c[1]+'</button>'}).join('')+'</div>'
+  +'<div class="search" style="max-width:340px;margin-bottom:14px">'+icon('search',17)+'<input data-inp="oq" type="search" placeholder="Buscar por código ou item…" value="'+esc(state.oq)+'" aria-label="Buscar pedidos"></div>'
+  +'<div class="order-list" id="orderList"></div>';
+  return html;
+}
+function renderOrderList(){
+  var el=$('#orderList');if(!el)return;
+  var list;
+  if(state.orderFilter==='express'||state.orderFilter==='scheduled')list=state.orders.filter(function(o){return o.status===state.orderFilter});
+  else{list=state.orders.filter(function(o){return o.status!=='express'&&o.status!=='scheduled'});
+    if(state.orderFilter!=='all')list=list.filter(function(o){return o.status===state.orderFilter})}
+  if(state.oq){var q=norm(state.oq);list=list.filter(function(o){return norm(o.code+' '+o.items.map(function(i){return i.name}).join(' ')).indexOf(q)>=0})}
+  el.innerHTML=list.length?list.map(orderRowHTML).join('')
+    :'<div class="empty card"><span class="ee">🧾</span><b>Nenhum pedido aqui</b><span class="sub">'+(state.orderFilter==='all'?'Suas compras aparecem neste histórico.':'Nada com este filtro no momento.')+'</span><button class="btn btn-s" data-nav="loja">'+icon('store',16)+' Ir às compras</button></div>';
+}
+function prefRow(key,e,t,s){
+  return '<div class="pref-row"><span style="font-size:20px">'+e+'</span><span class="t"><b>'+t+'</b><span>'+s+'</span></span>'
+  +'<button class="switch" role="switch" aria-checked="'+state.prefs[key]+'" data-action="pref" data-key="'+key+'" aria-label="'+t+'"></button></div>';
+}
+function phasePreviewHTML(mode,date){
+  if(!isDate(date))return '— informe a data';
+  var tmp={};for(var k in state.profile)tmp[k]=state.profile[k];
+  tmp.mode=mode;tmp.dueDate=mode==='gest'?date:null;tmp.birthDate=mode==='baby'?date:null;
+  var ph=getPhase(tmp);
+  if(ph.expired)return '⚠️ bebê com mais de 1 ano — ciclo expirado';
+  return ph.e+' '+ph.short+' · '+ph.label;
+}
+function vPerfil(){
+  var pf=state.profile,ph=getPhase();
+  var preview=phasePreviewHTML(pf.mode,pf.mode==='gest'?pf.dueDate:pf.birthDate);
+  var html='<div class="sec-head"><h2 class="h-sec">Perfil & <em>ciclo</em></h2><span class="sub">membro desde '+fDateFull(pf.joined)+'</span></div>'
+  +'<div class="card prof-head" style="margin-bottom:16px">'
+  +'<span class="avatar">'+esc(pf.name.trim()[0]||'💗')+'</span>'
+  +'<span style="flex:1;min-width:160px"><b style="font-family:var(--serif);font-size:21px;color:var(--berry)">'+esc(pf.name)+'</b><br>'
+  +'<span class="sub">'+ph.e+' '+esc(ph.label)+' · '+esc(ph.short)+'</span></span>'
+  +'<span class="tag tag-fit">'+icon('shield',13)+' dados só no seu aparelho</span></div>';
+  if(ph.expired)html+='<div class="warn-banner" style="margin-bottom:16px">'+icon('alert',18)+'<span><b>Ciclo expirado — bebê com mais de 1 ano</b>Inicie um novo ciclo (nova gravidez ou novo bebê) para reativar as recomendações por fase.</span><button class="btn btn-p btn-sm" data-action="new-cycle" style="margin-left:auto">'+icon('spark',15)+' Novo ciclo</button></div>';
+  html+='<div class="pgrid-2">'
+  +'<form class="card pad" data-form="profile" novalidate>'
+  +'<b class="tt">'+icon('pen',18)+' Cadastro da mãe</b>'
+  +'<div class="form-grid">'
+  +'<div class="field full"><label for="pf-name">Nome completo</label><input class="inp" id="pf-name" name="name" value="'+esc(pf.name)+'" autocomplete="name"><span class="f-err" data-err="name">Informe seu nome.</span></div>'
+  +'<div class="field"><label for="pf-phone">Celular</label><input class="inp" id="pf-phone" name="phone" data-inp="phone" value="'+esc(pf.phone)+'" inputmode="tel" autocomplete="tel"><span class="f-err" data-err="phone">Telefone incompleto.</span></div>'
+  +'<div class="field"><label>&nbsp;</label><div class="seg" role="radiogroup" aria-label="Momento atual">'
+  +'<label><input type="radio" name="mode" value="gest" '+(pf.mode==='gest'?'checked':'')+'><span>🤰 Gestante</span></label>'
+  +'<label><input type="radio" name="mode" value="baby" '+(pf.mode==='baby'?'checked':'')+'><span>👶 Mãe de bebê</span></label></div></div>'
+  +'<div class="field full"><label for="pf-addr">Endereço de entrega</label><textarea class="inp" id="pf-addr" name="address" autocomplete="street-address">'+esc(pf.address)+'</textarea><span class="f-err" data-err="address">Endereço muito curto.</span></div>'
+  +'<div class="field" id="wrap-due" '+(pf.mode==='gest'?'':'hidden')+'><label for="pf-due">Data prevista do parto (DPP)</label><input class="inp" type="date" id="pf-due" name="dueDate" value="'+(pf.dueDate||'')+'"><span class="f-err" data-err="date">Confira a data.</span></div>'
+  +'<div class="field" id="wrap-birth" '+(pf.mode==='baby'?'':'hidden')+'><label for="pf-birth">Nascimento do bebê</label><input class="inp" type="date" id="pf-birth" name="birthDate" value="'+(pf.birthDate||'')+'" max="'+iso(today())+'"><span class="f-err" data-err="date">Confira a data.</span></div>'
+  +'<div class="field full"><label>Fase calculada</label><div id="phasePreview" class="tag tag-fit" style="align-self:flex-start;font-size:13px;padding:8px 14px">'+esc(preview)+'</div></div>'
+  +'</div><button class="btn btn-p btn-block" type="submit" style="margin-top:14px">'+icon('check',17)+' Salvar cadastro</button></form>'
+  +'<div style="display:flex;flex-direction:column;gap:16px">'
+  +'<div class="card pad"><b class="tt">'+icon('heart',18)+' Ciclo de maternidade</b>'+cycleBarHTML(ph)
+  +'<div class="kv" style="margin-top:12px"><span>Situação</span><b>'+(ph.expired?'⚠️ expirado':'💗 ativo')+'</b></div>'
+  +'<div class="kv"><span>'+(ph.mode==='gest'?'DPP':'Nascimento')+'</span><b class="num">'+(ph.mode==='gest'?fDateFull(pf.dueDate):pf.birthDate?fDateFull(pf.birthDate):'—')+'</b></div>'
+  +'<div class="kv"><span>Ciclo válido até</span><b class="num">'+(ph.expiresAt?fDateFull(ph.expiresAt):'—')+'</b></div>'
+  +'<button class="btn btn-s btn-block" data-action="new-cycle" style="margin-top:12px">'+icon('spark',16)+' Nova gravidez / novo ciclo</button>';
+  if(state.cycles.length){
+    html+='<div class="divider"></div><b style="font-size:13px;color:var(--berry)">Ciclos anteriores</b><div class="cycle-hist">'
+    +state.cycles.map(function(c){return '<div class="ch">'+(c.mode==='gest'?'🤰':'👶')+' <b>'+esc(c.label)+'</b><span style="margin-left:auto" class="num">encerrado '+fDate(c.ended)+'</span></div>'}).join('')+'</div>';
+  }
+  html+='</div><div class="card pad"><b class="tt">'+icon('bell',18)+' Preferências</b>'
+  +prefRow('silent','🌙','Entrega silenciosa padrão','Não tocar campainha — bebê dormindo')
+  +prefRow('notifs','🔔','Notificações do app','Avisos de pedidos e novidades')
+  +prefRow('recs','💗','Sugestões da minha fase','Selos e recomendações personalizadas')
+  +'</div><div class="card pad"><b class="tt">'+icon('info',18)+' Sobre o '+BRAND+'</b>'
+  +'<p class="sub" style="line-height:1.6">Praticidade, segurança e comodidade para gestantes e mães de bebês até 1 ano: alimentos, medicamentos, higiene e maternidade — <b style="color:var(--berry)">24 horas</b>, sem deslocamento. Acompanhamos seu ciclo da gestação ao primeiro ano do bebê e recomeçamos com você a cada nova gravidez. 💗</p>'
+  +'<div class="divider"></div><button class="btn btn-danger btn-sm" data-action="reset-data">'+icon('undo',15)+' Restaurar dados de demonstração</button></div>'
+  +'</div></div><div class="footer-note">'+BRAND+' · feito com <b>💗</b> para quem cuida</div>';
+  return html;
+}
+
+function renderView(){
+  var v=state.view,el=$('#view');if(!el)return;
+  el.innerHTML=v==='home'?vHome():v==='loja'?vLoja():v==='kits'?vKits():v==='pedidos'?vPedidos():vPerfil();
+  el.classList.remove('view');void el.offsetWidth;el.classList.add('view');
+  $$('[data-nav]').forEach(function(b){var on=b.dataset.nav===v;b.classList.toggle('on',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+  if(v==='loja')renderLojaResults();
+  if(v==='pedidos')renderOrderList();
+  if(io)io.disconnect();
+  if(!RM&&'IntersectionObserver' in window){
+    io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.08});
+    $$('[data-reveal]').forEach(function(n){io.observe(n)});
+  }else $$('[data-reveal]').forEach(function(n){n.classList.add('in')});
+  renderPill();
+}
+var NAVS=[['home','home','Início'],['loja','store','Loja'],['kits','gift','Kits'],['pedidos','receipt','Pedidos'],['perfil','user','Perfil']];
+function buildNav(){
+  NAVS.forEach(function(n){
+    var id=n[0],ic=n[1],l=n[2];
+    var sn=$('#sn-'+id),tb=$('#tb-'+id);
+    if(sn)sn.innerHTML=icon(ic,20)+'<span>'+l+'</span>'+(id==='pedidos'?'<span class="nbadge num" id="sbBadge" hidden>0</span>':'');
+    if(tb)tb.innerHTML=icon(ic,21)+'<span>'+l+'</span>'+(id==='pedidos'?'<span class="nbadge num" id="tbBadge" hidden>0</span>':'');
+  });
+  $('#logoSide').innerHTML=logoSVG(40)+'<div><div class="logo-word">'+BRAND+'</div><div class="logo-sub">delivery materno 24h</div></div>';
+  $('#logoTop').innerHTML=logoSVG(30)+'<div class="logo-word">'+BRAND+'</div>';
+  $('#searchIc').innerHTML=icon('search',18);
+  $('#cartIc').innerHTML=icon('cart',22);
+  $$('.layer-head .icon-btn').forEach(function(b){if(!b.innerHTML)b.innerHTML=icon('x',18)});
+}
+function renderBadges(){
+  var n=0;state.cart.forEach(function(l){n+=l.qty});
+  var cb=$('#cartBadge');if(cb){cb.hidden=n===0;cb.textContent=n}
+  var a=activeOrders().length;
+  ['sbBadge','tbBadge'].forEach(function(id){var el=$('#'+id);if(el){el.hidden=a===0;el.textContent=a}});
+  var cc=$('#cartCount');if(cc)cc.textContent=n?n+(n===1?' item':' itens'):'';
+}
+function renderChip(){
+  var ph=getPhase();
+  $('#phaseChip').innerHTML='<span style="font-size:16px">'+ph.e+'</span><span class="pc-label num">'+esc(ph.short)+'</span>';
+  $('#sidePhase').innerHTML='<div style="display:flex;align-items:center;gap:11px"><span style="font-size:26px">'+ph.e+'</span><span><b style="font-size:14px;color:var(--berry)" class="num">'+esc(ph.short)+' · '+esc(ph.label)+'</b><br><span class="sub" style="font-size:11.5px">'+(ph.expired?'ciclo expirado':ph.mode==='gest'&&ph.daysLeft>=0?'DPP em ~'+ph.daysLeft+' dias':'toque para gerenciar')+'</span></span></div>'
+  +'<div class="bar" style="margin-top:10px;height:6px"><i style="width:'+Math.round(ph.progress*100)+'%"></i></div>';
+}
+function renderPill(){
+  var p=$('#pill'),act=activeOrders();
+  if(!act.length||state.view==='pedidos'){p.hidden=true;return}
+  p.hidden=false;
+  var o=act[0];
+  $('#pillTxt').textContent=o.status==='scheduled'?o.code+' agendado · '+fDate(o.schedule.date):o.code+' · '+STAGES[o.stage]+' · '+etaText(o).replace(/.*· /,'');
+}
+function renderAll(){renderChip();renderBadges();renderView();if(isOpen('cart'))renderCart()}
+function nav(v){state.view=v;save();renderView();window.scrollTo({top:0,behavior:'auto'})}
+
+function isOpen(id){return stack.some(function(l){return l.id===id})}
+function openLayer(id){
+  var el=$('#layer-'+id);if(!el||isOpen(id))return;
+  stack.push({id:id,el:el,lastFocus:document.activeElement});
+  el.removeAttribute('inert');el.setAttribute('aria-hidden','false');
+  requestAnimationFrame(function(){el.classList.add('open')});
+  $('#scrim').classList.add('show');document.body.classList.add('lock');
+  setTimeout(function(){var f=el.querySelector('[data-autofocus]')||el.querySelector('input,button,select,textarea');if(f)f.focus({preventScroll:true})},80);
+}
+function closeLayer(id){
+  var i=-1;for(var j=0;j<stack.length;j++){if(stack[j].id===id){i=j;break}}
+  if(i<0)return;
+  var l=stack.splice(i,1)[0];
+  l.el.classList.remove('open');l.el.setAttribute('inert','');l.el.setAttribute('aria-hidden','true');
+  if(l.lastFocus&&l.lastFocus.focus)try{l.lastFocus.focus({preventScroll:true})}catch(e){}
+  if(!stack.length){$('#scrim').classList.remove('show');document.body.classList.remove('lock')}
+}
+function closeTop(){if(stack.length)closeLayer(stack[stack.length-1].id)}
+
+function renderCart(){
+  var lines=cartLines(),t=totals();
+  var freeEl=$('#cartFree');
+  if(t.sub===0){freeEl.hidden=true}else{
+    freeEl.hidden=false;
+    var remain=12000-(t.sub-t.discount);
+    freeEl.innerHTML=(t.free?'🎉 <b>Frete grátis</b> aplicado neste pedido!':'Faltam <b class="num">'+fmt(Math.max(0,remain))+'</b> para o frete grátis')
+      +'<div class="bar"><i style="width:'+clamp((t.sub-t.discount)/12000*100,0,100)+'%"></i></div>';
+  }
+  var body=$('#cartLines'),sc=body.scrollTop;
+  body.innerHTML=lines.length?lines.map(function(l,i){
+    return '<div class="cline" draggable="true" data-idx="'+i+'">'
+    +'<span class="grip" title="Arraste para reordenar">'+icon('grip',16)+'</span>'
+    +'<span class="ctile" style="background:'+catOf(l.cat).g+'">'+l.e+'</span>'
+    +'<span class="ct"><b>'+esc(l.name)+'</b><span class="num">'+fmt(l.unit)+' · '+esc(l.sub)+'</span>'
+    +'<div class="move-btns" style="flex-direction:row;margin-top:4px">'
+    +'<button data-action="move-line" data-idx="'+i+'" data-dir="-1" aria-label="Mover para cima" '+(i===0?'disabled style="opacity:.3"':'')+'>'+icon('chevU',13)+'</button>'
+    +'<button data-action="move-line" data-idx="'+i+'" data-dir="1" aria-label="Mover para baixo" '+(i===lines.length-1?'disabled style="opacity:.3"':'')+'>'+icon('chevD',13)+'</button>'
+    +'</div></span>'
+    +'<span class="cp"><span class="price num">'+fmt(l.unit*l.qty)+'</span>'
+    +'<span style="display:flex;gap:6px;align-items:center">'+stepperHTML(l.kind,l.id)
+    +'<button class="icon-btn" style="width:32px;height:32px" data-action="remove-line" data-kind="'+l.kind+'" data-id="'+l.id+'" aria-label="Remover">'+icon('trash',15)+'</button></span></span></div>';
+  }).join('')
+  :'<div class="empty"><span class="ee">🪺</span><b>Sacola vazinha</b><span class="sub">Que tal começar pelos kits da sua fase?</span><button class="btn btn-p" data-action="cart-explore">'+icon('store',17)+' Explorar a loja</button></div>';
+  body.scrollTop=sc;
+  $('#cartFoot').innerHTML=lines.length
+    ?(state.coupon
+      ?'<div class="coup-applied">'+icon('check',15)+' Cupom <b>'+esc(state.coupon)+'</b> aplicado<button class="icon-btn" style="width:28px;height:28px;margin-left:auto" data-action="remove-coupon" aria-label="Remover cupom">'+icon('x',14)+'</button></div>'
+      :'<div class="coup-row"><input class="inp" data-inp="coupon" placeholder="Cupom (ex.: '+COUPON+')" value="'+esc(couponDraft)+'" aria-label="Cupom de desconto"><button class="btn btn-s btn-sm" data-action="apply-coupon">Aplicar</button></div><span class="f-err" id="coupErr" style="margin:-6px 0 8px">Cupom inválido. Tente '+COUPON+' ou FRETEGRATIS.</span>')
+    +'<div class="tot-row"><span>Subtotal</span><span class="num">'+fmt(t.sub)+'</span></div>'
+    +(t.discount?'<div class="tot-row disc"><span>Desconto (10%)</span><span class="num">−'+fmt(t.discount)+'</span></div>':'')
+    +'<div class="tot-row"><span>Entrega'+(t.free?' 💗':'')+'</span><span class="num">'+(t.fee?fmt(t.fee):'grátis')+'</span></div>'
+    +'<div class="tot-row big"><span>Total</span><span class="num">'+fmt(t.total)+'</span></div>'
+    +'<button class="btn btn-p btn-block" style="margin-top:12px" data-action="checkout">'+icon('shield',17)+' Finalizar pedido</button>'
+    :'';
+}
+
+function openProduct(id){
+  var p=prod(id);if(!p){toast('Produto indisponível.','warn','📦');return}
+  var pt=partner(p.pt),c=catOf(p.cat);dQty=Math.max(1,lineQty('p',id));detailCtx={type:'p',id:id};
+  $('#detailTitle').textContent='Produto';
+  $('#detailBody').innerHTML=''
+  +'<div class="detail-hero" style="background:'+c.g+'"><span>'+p.e+'</span></div>'
+  +'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><span class="tag tag-cat">'+c.e+' '+c.label+'</span>'
+  +'<span class="tag" style="background:var(--amber-s);color:#8A5A00">'+icon('star',12)+' '+p.rating.toFixed(1)+'</span>'
+  +(state.prefs.recs&&fits(p)?'<span class="tag tag-fit">💗 ideal para sua fase</span>':'')+'</div>'
+  +'<h3 style="font-family:var(--serif);font-size:22px;color:var(--berry)">'+esc(p.name)+'</h3>'
+  +'<p class="sub" style="margin:8px 0 12px;line-height:1.6">'+esc(p.desc)+'</p>'
+  +'<div class="tag" style="background:var(--teal-s);color:var(--teal);margin-bottom:12px">'+icon('zap',13)+' '+esc(p.tag)+'</div>'
+  +'<b style="font-size:13px;color:var(--berry)">Indicado para</b>'
+  +'<div class="phase-tags" style="margin:7px 0 14px">'+p.phases.map(function(k){return '<span class="chip" style="padding:5px 11px;font-size:11.5px;'+(getPhase().key===k?'background:var(--grad-p);color:#fff;border-color:transparent':'')+'">'+(k[0]==='g'?'🤰':'👶')+' '+(PH[k]||k)+'</span>'}).join('')+'</div>'
+  +'<div class="card pad" style="display:flex;align-items:center;gap:12px;padding:13px 15px">'
+  +'<span style="width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:21px;background:'+pt.g+'">'+pt.e+'</span>'
+  +'<span style="flex:1"><b style="font-size:13.5px">'+esc(pt.name)+'</b><br><span class="sub">'+pt.type+' · '+icon('clock',12)+' '+pt.eta+'</span></span>'
+  +'<span class="prate" style="font-size:13px">'+icon('star',13)+' '+pt.rating+'</span></div>'
+  +'<div style="display:flex;align-items:center;gap:12px;margin-top:18px">'
+  +'<span class="stepper" style="padding:4px"><button data-action="d-dec" aria-label="Diminuir">'+icon('minus',16)+'</button><span class="q num" id="dQty">'+dQty+'</span><button data-action="d-inc" aria-label="Aumentar">'+icon('plus',16)+'</button></span>'
+  +'<button class="btn btn-p" style="flex:1" data-action="d-add" data-kind="p" data-id="'+p.id+'" id="dAdd">'+icon('cart',17)+' Adicionar · <span class="num" id="dTot">'+fmt(p.price*dQty)+'</span></button></div>';
+  openLayer('detail');
+}
+function openKit(id){
+  var k=kit(id);if(!k){toast('Kit indisponível.','warn','🎁');return}
+  detailCtx={type:'k',id:id};
+  $('#detailTitle').textContent='Kit por fase';
+  $('#detailBody').innerHTML=''
+  +'<div class="khead" style="background:'+k.hue+';border-radius:16px;min-height:110px">'+(fits(k)?'<span class="tag">💗 sua fase</span>':'')+'<div class="ke" style="font-size:36px">'+k.items.map(function(x){var p=prod(x);return p?p.e:'📦'}).join('')+'</div><b style="font-size:22px">'+esc(k.name)+'</b></div>'
+  +'<p class="sub" style="margin:12px 0;line-height:1.6">'+esc(k.desc)+'</p>'
+  +'<div class="phase-tags" style="margin-bottom:12px">'+k.phases.map(function(x){return '<span class="tag tag-cat">'+(x[0]==='g'?'🤰':'👶')+' '+(PH[x]||x)+'</span>'}).join('')+'</div>'
+  +'<b style="font-size:13px;color:var(--berry)">O que vem no kit</b>'
+  +'<div style="margin:8px 0 14px">'+k.items.map(function(x){var p=prod(x);return p?'<div class="rev-line"><span class="re">'+p.e+'</span><b>'+esc(p.name)+'</b><span class="sub num" style="text-decoration:line-through">'+fmt(p.price)+'</span></div>':''}).join('')+'</div>'
+  +'<div class="rev-info"><div class="kv"><span>Comprando separado</span><span class="num" style="text-decoration:line-through">'+fmt(k.sum)+'</span></div>'
+  +'<div class="kv"><span>Você economiza</span><b class="num" style="color:var(--ok)">−'+fmt(k.save)+'</b></div>'
+  +'<div class="kv" style="font-size:16px"><span style="color:var(--berry);font-weight:800">Preço do kit</span><b class="num" style="color:var(--berry)">'+fmt(k.price)+'</b></div></div>'
+  +'<button class="btn btn-p btn-block" style="margin-top:16px" data-action="add" data-kind="k" data-id="'+k.id+'">'+icon('gift',17)+' Adicionar kit à sacola</button>';
+  openLayer('detail');
+}
+function openOrder(id){
+  var o=null;for(var i=0;i<state.orders.length;i++){if(state.orders[i].id===id){o=state.orders[i];break}}
+  if(!o)return;detailCtx={type:'o',id:id};
+  $('#detailTitle').textContent='Pedido '+o.code;
+  var st={express:['st-express','Em andamento'],scheduled:['st-scheduled','Agendado'],delivered:['st-delivered','Entregue'],cancelled:['st-cancelled','Cancelado']}[o.status]||['st-delivered','Entregue'];
+  var payIc={pix:'pix',card:'card',cash:'cash'}[o.pay.method]||'card';
+  var n=0;o.items.forEach(function(x){n+=x.qty});
+  $('#detailBody').innerHTML=''
+  +'<div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap"><span class="status '+st[0]+'">'+st[1]+'</span><span class="sub num">'+fWhen(o.placedAt)+' · '+n+' item(ns)</span></div>'
+  +(o.status==='express'?'<div class="card pad" style="margin-bottom:14px" data-track-simple="'+o.id+'">'+simpleTrackHTML(o)+'</div>':'')
+  +(o.status==='scheduled'?'<div class="rev-info" style="margin-bottom:14px"><div class="ri">'+icon('cal',16)+'<span><b>Entrega agendada</b><br>'+fDateFull(o.schedule.date)+' · '+esc(o.schedule.slot)+'</span></div></div>':'')
+  +(o.status==='cancelled'?'<div class="warn-banner" style="margin-bottom:14px;background:var(--danger-s);border-color:#F3C1C1;color:var(--danger)">'+icon('alert',17)+'<span><b>Pedido cancelado</b>Pagamento estornado em até 2 dias úteis (simulação).</span></div>':'')
+  +'<b style="font-size:13px;color:var(--berry)">Itens</b>'
+  +'<div style="margin:6px 0 14px">'+o.items.map(function(i){return '<div class="rev-line"><span class="re">'+i.e+'</span><b>'+esc(i.name)+(i.contents?'<br><span class="sub" style="font-weight:500;font-size:11px">'+i.contents.map(esc).join(' · ')+'</span>':'')+'</b><span class="sub num">×'+i.qty+'</span><span class="num" style="font-weight:700">'+fmt(i.price*i.qty)+'</span></div>'}).join('')+'</div>'
+  +'<div class="rev-info" style="margin-bottom:14px">'
+  +'<div class="ri">'+icon('pin',16)+'<span><b>Endereço</b><br>'+esc(o.address)+'</span></div>'
+  +'<div class="ri">'+icon(payIc,16)+'<span><b>Pagamento</b><br>'+esc(o.pay.detail)+'</span></div>'
+  +(o.silent?'<div class="ri">'+icon('moon',16)+'<span><b>Entrega silenciosa</b> — campainha não será tocada 🌙</span></div>':'')
+  +(o.noContact?'<div class="ri">'+icon('shield',16)+'<span><b>Entrega sem contato</b> na porta</span></div>':'')+'</div>'
+  +'<div class="tot-row"><span>Subtotal</span><span class="num">'+fmt(o.subtotal)+'</span></div>'
+  +(o.discount?'<div class="tot-row disc"><span>Desconto</span><span class="num">−'+fmt(o.discount)+'</span></div>':'')
+  +'<div class="tot-row"><span>Entrega</span><span class="num">'+(o.fee?fmt(o.fee):'grátis')+'</span></div>'
+  +'<div class="tot-row big"><span>Total</span><span class="num">'+fmt(o.total)+'</span></div>'
+  +(o.status==='delivered'?'<div class="divider"></div><b style="font-size:13px;color:var(--berry)">Linha do tempo</b>'+stagesHTML(o):'')
+  +'<button class="btn btn-p btn-block" style="margin-top:16px" data-action="reorder" data-id="'+o.id+'">'+icon('repeat',17)+' Comprar novamente</button>';
+  openLayer('detail');
+}
+
+function openCheckout(){
+  if(!state.cart.length)return;
+  ck={step:1,ship:'now',date:iso(addD(today(),1)),slot:SLOTS[2],silent:state.prefs.silent,noContact:false,
+      pay:'pix',addr:state.profile.address,card:{num:'',name:'',exp:'',cvv:''},change:'',confirming:false};
+  closeLayer('cart');renderCheckout();openLayer('checkout');
+}
+function renderCheckout(){
+  if(!ck)return;
+  var t=totals();
+  $('#ckSteps').innerHTML=[['Entrega','pin'],['Pagamento','card'],['Confirmar','check']].map(function(s,i){
+    var n=i+1,cls=ck.step===n?'on':ck.step>n?'done':'';
+    return '<div class="ck-step '+cls+'"><span class="n">'+(ck.step>n?icon('check',12):n)+'</span>'+icon(s[1],15)+'<span>'+s[0]+'</span></div>';
+  }).join('');
+  var body=$('#ckBody'),foot=$('#ckFoot');
+  if(ck.step===1){
+    body.innerHTML=''
+    +'<div class="ck-sec"><b>'+icon('pin',16)+' Endereço de entrega</b>'
+    +'<textarea class="inp" id="ckAddr" rows="2" aria-label="Endereço">'+esc(ck.addr)+'</textarea>'
+    +'<span class="f-err" id="errAddr">Informe um endereço completo.</span></div>'
+    +'<div class="ck-sec"><b>'+icon('clock',16)+' Quando entregar?</b>'
+    +'<div style="display:flex;flex-direction:column;gap:9px">'
+    +'<label class="radio-card '+(ck.ship==='now'?'on':'')+'"><input type="radio" name="ck-ship" value="now" '+(ck.ship==='now'?'checked':'')+'><span class="rc-t"><b>'+icon('zap',15)+' Agora · entrega express</b><span>35–50 min · acompanhamento em tempo real</span></span></label>'
+    +'<label class="radio-card '+(ck.ship==='later'?'on':'')+'"><input type="radio" name="ck-ship" value="later" '+(ck.ship==='later'?'checked':'')+'><span class="rc-t"><b>'+icon('cal',15)+' Agendar entrega</b><span>escolha o dia e a janela de horário</span></span></label></div>'
+    +'<div id="ckSched" '+(ck.ship==='later'?'':'hidden')+' style="margin-top:10px"><div class="cc-grid">'
+    +'<div class="field"><label for="ckDate">Dia</label><input class="inp" type="date" id="ckDate" data-inp="ck-date" value="'+ck.date+'" min="'+iso(today())+'"></div>'
+    +'<div class="field"><label for="ckSlot">Janela</label><select class="inp" id="ckSlot" data-inp="ck-slot">'+SLOTS.map(function(s){return '<option '+(ck.slot===s?'selected':'')+'>'+s+'</option>'}).join('')+'</select></div>'
+    +'</div><span class="f-err" id="errSched">Escolha uma data válida (hoje ou depois).</span></div></div>'
+    +'<div class="ck-sec"><b>'+icon('moon',16)+' Jeito Madux de entregar</b>'
+    +'<div class="pref-row"><span style="font-size:19px">🌙</span><span class="t"><b>Entrega silenciosa</b><span>Não tocar campainha — bebê dormindo 😴</span></span><button type="button" class="switch" role="switch" aria-checked="'+ck.silent+'" data-action="ck-toggle" data-key="silent" aria-label="Entrega silenciosa"></button></div>'
+    +'<div class="pref-row"><span style="font-size:19px">🤝</span><span class="t"><b>Sem contato</b><span>Deixar na porta e avisar pelo app</span></span><button type="button" class="switch" role="switch" aria-checked="'+ck.noContact+'" data-action="ck-toggle" data-key="noContact" aria-label="Sem contato"></button></div></div>';
+    foot.innerHTML='<div style="display:flex;gap:10px"><button class="btn btn-g" data-action="ck-back">'+icon('chevL',16)+' Sacola</button><button class="btn btn-p" style="flex:1" data-action="ck-next">Pagamento '+icon('arrowR',16)+'</button></div>';
+  }else if(ck.step===2){
+    function payCard(m,ic,tt,s){return '<label class="radio-card '+(ck.pay===m?'on':'')+'"><input type="radio" name="ck-pay" value="'+m+'" '+(ck.pay===m?'checked':'')+'><span class="rc-t"><b>'+icon(ic,15)+' '+tt+'</b><span>'+s+'</span></span></label>'}
+    var panel='';
+    if(ck.pay==='pix'){
+      panel='<div class="pix-box" style="margin-top:12px"><div class="qr">'+pixQR(t.total)+'</div>'
+      +'<div class="pix-code"><b style="font-size:13px;color:var(--berry)">Pix copia e cola</b>'
+      +'<div class="code" style="margin:7px 0">'+pixCode(t.total)+'</div>'
+      +'<button class="btn btn-s btn-sm" data-action="copy-pix">'+icon('box',15)+' Copiar código</button>'
+      +'<p class="sub" style="font-size:11px;margin-top:8px">Aprovação simulada na confirmação do pedido.</p></div></div>';
+    }else if(ck.pay==='card'){
+      panel='<div class="cc-grid" style="margin-top:12px">'
+      +'<div class="field full"><label>Número do cartão</label><input class="inp num" id="ccNum" data-inp="cc-num" inputmode="numeric" placeholder="0000 0000 0000 0000" maxlength="19" value="'+esc(ck.card.num)+'"><span class="f-err" data-err="ccnum">Número incompleto (16 dígitos).</span></div>'
+      +'<div class="field full"><label>Nome impresso</label><input class="inp" id="ccName" data-inp="cc-name" placeholder="Como está no cartão" value="'+esc(ck.card.name)+'" autocomplete="cc-name"><span class="f-err" data-err="ccname">Informe o nome.</span></div>'
+      +'<div class="field"><label>Validade</label><input class="inp num" id="ccExp" data-inp="cc-exp" inputmode="numeric" placeholder="MM/AA" maxlength="5" value="'+esc(ck.card.exp)+'"><span class="f-err" data-err="ccexp">Validade inválida.</span></div>'
+      +'<div class="field"><label>CVV</label><input class="inp num" id="ccCvv" data-inp="cc-cvv" inputmode="numeric" placeholder="123" maxlength="4" value="'+esc(ck.card.cvv)+'"><span class="f-err" data-err="cccvv">CVV inválido.</span></div></div>';
+    }else{
+      panel='<div class="field" style="margin-top:12px;max-width:240px"><label>Troco para (opcional)</label><input class="inp num" data-inp="ck-change" inputmode="decimal" placeholder="ex.: 100,00" value="'+esc(ck.change)+'"><span class="f-err" id="errChange">Valor menor que o total ('+fmt(t.total)+').</span><span class="sub" style="font-size:11.5px">Deixe vazio se não precisar de troco.</span></div>';
+    }
+    body.innerHTML='<div class="ck-sec"><b>'+icon('card',16)+' Forma de pagamento</b>'
+    +'<div style="display:flex;flex-direction:column;gap:9px">'
+    +payCard('pix','pix','Pix','aprovação na hora · sem taxas')
+    +payCard('card','card','Cartão de crédito','cobrado na confirmação')
+    +payCard('cash','cash','Dinheiro','pague na entrega')+'</div>'+panel+'</div>';
+    foot.innerHTML='<div style="display:flex;gap:10px"><button class="btn btn-g" data-action="ck-back">'+icon('chevL',16)+' Voltar</button><button class="btn btn-p" style="flex:1" data-action="ck-next">Revisar '+icon('arrowR',16)+'</button></div>';
+  }else{
+    var lines=cartLines(),n=0;lines.forEach(function(l){n+=l.qty});
+    var when=ck.ship==='now'?'Agora · express 35–50 min':fDateFull(ck.date)+' · '+ck.slot;
+    var payL={pix:'Pix (aprovado na confirmação)',card:'Cartão final '+(ck.card.num.replace(/\D/g,'').slice(-4)||'••••'),cash:'Dinheiro'+(ck.change?' · troco para R$ '+esc(ck.change):' · sem troco')}[ck.pay];
+    body.innerHTML=''
+    +'<div class="ck-sec"><b>'+icon('receipt',16)+' Itens ('+n+')</b>'
+    +lines.map(function(l){return '<div class="rev-line"><span class="re">'+l.e+'</span><b>'+esc(l.name)+'</b><span class="sub num">×'+l.qty+'</span><span class="num" style="font-weight:700">'+fmt(l.unit*l.qty)+'</span></div>'}).join('')+'</div>'
+    +'<div class="ck-sec"><div class="rev-info">'
+    +'<div class="ri">'+icon('pin',16)+'<span><b>Endereço</b><br>'+esc(ck.addr)+'</span></div>'
+    +'<div class="ri">'+icon(ck.ship==='now'?'zap':'cal',16)+'<span><b>Entrega</b><br>'+when+'</span></div>'
+    +'<div class="ri">'+icon({pix:'pix',card:'card',cash:'cash'}[ck.pay],16)+'<span><b>Pagamento</b><br>'+payL+'</span></div>'
+    +(ck.silent?'<div class="ri">'+icon('moon',16)+'<span><b>Silenciosa</b> — sem campainha 🌙</span></div>':'')
+    +(ck.noContact?'<div class="ri">'+icon('shield',16)+'<span><b>Sem contato</b> na porta</span></div>':'')+'</div></div>'
+    +'<div class="tot-row"><span>Subtotal</span><span class="num">'+fmt(t.sub)+'</span></div>'
+    +(t.discount?'<div class="tot-row disc"><span>Cupom '+esc(state.coupon)+'</span><span class="num">−'+fmt(t.discount)+'</span></div>':'')
+    +'<div class="tot-row"><span>Entrega</span><span class="num">'+(t.fee?fmt(t.fee):'grátis 💗')+'</span></div>'
+    +'<div class="tot-row big"><span>Total</span><span class="num">'+fmt(t.total)+'</span></div>';
+    foot.innerHTML='<div style="display:flex;gap:10px"><button class="btn btn-g" data-action="ck-back">'+icon('chevL',16)+' Voltar</button><button class="btn btn-p" style="flex:1" data-action="confirm-order" id="ckConfirm">'+icon('heart',17)+' Confirmar · <span class="num">'+fmt(t.total)+'</span></button></div>';
+  }
+}
+function pixCode(total){
+  var v=String(total).padStart(4,'0');
+  return '00020126580014BR.GOV.BCB.PIX0136madux-app-'+v+'-demo520400005303986540'+(total/100).toFixed(2)+'5802BR5909MADUX APP6009SAO PAULO62070503***6304'+(total%9973).toString(16).toUpperCase().padStart(4,'0');
+}
+function pixQR(seed){
+  var h=seed>>>0;
+  function rnd(){h=(Math.imul(h,1103515245)+12345)>>>0;return (h>>>8)/16777216}
+  var n=21,c=6,cells='';
+  function finder(x,y){return '<rect x="'+x*c+'" y="'+y*c+'" width="'+7*c+'" height="'+7*c+'" fill="#43112E"/><rect x="'+(x+1)*c+'" y="'+(y+1)*c+'" width="'+5*c+'" height="'+5*c+'" fill="#fff"/><rect x="'+(x+2)*c+'" y="'+(y+2)*c+'" width="'+3*c+'" height="'+3*c+'" fill="#E0356F"/>'}
+  for(var y=0;y<n;y++)for(var x=0;x<n;x++){
+    var inF=(x<8&&y<8)||(x>n-9&&y<8)||(x<8&&y>n-9);if(inF)continue;
+    if(rnd()>.52)cells+='<rect x="'+x*c+'" y="'+y*c+'" width="'+c+'" height="'+c+'" fill="#43112E"/>';
+  }
+  return '<svg width="126" height="126" viewBox="0 0 '+n*c+' '+n*c+'" aria-label="QR Code Pix (demonstração)">'+cells+finder(0,0)+finder(n-7,0)+finder(0,n-7)+'</svg>';
+}
+function validateStep1(){
+  var ok=true;
+  ck.addr=$('#ckAddr').value.trim();
+  var ea=$('#errAddr');
+  if(ck.addr.length<8){ea.classList.add('show');$('#ckAddr').classList.add('err','shake');setTimeout(function(){var el=$('#ckAddr');if(el)el.classList.remove('shake')},450);ok=false}
+  else{ea.classList.remove('show');$('#ckAddr').classList.remove('err')}
+  if(ck.ship==='later'){
+    var es=$('#errSched');
+    var valid=isDate(ck.date)&&diffD(parseD(ck.date),today())>=0;
+    if(!valid){es.classList.add('show');ok=false}else es.classList.remove('show');
+  }
+  return ok;
+}
+function validateStep2(){
+  var ok=true;
+  function err(k,show){var el=document.querySelector('[data-err="'+k+'"]');if(el)el.classList.toggle('show',show);if(show)ok=false}
+  if(ck.pay==='card'){
+    err('ccnum',ck.card.num.replace(/\D/g,'').length!==16);
+    err('ccname',ck.card.name.trim().length<3);
+    var m=ck.card.exp.match(/^(\d{2})\/(\d{2})$/),expOk=false;
+    if(m){var mm=+m[1],yy=2000+ +m[2],now=new Date();expOk=mm>=1&&mm<=12&&(yy>now.getFullYear()||(yy===now.getFullYear()&&mm>=now.getMonth()+1))}
+    err('ccexp',!expOk);
+    err('cccvv',!/^\d{3,4}$/.test(ck.card.cvv));
+  }else if(ck.pay==='cash'&&ck.change.trim()){
+    var v=Math.round(parseFloat(ck.change.replace(/\./g,'').replace(',','.'))*100);
+    var bad=isNaN(v)||v<totals().total;
+    $('#errChange').classList.toggle('show',bad);if(bad)ok=false;
+  }
+  if(!ok){var b=$('#ckBody');b.classList.add('shake');setTimeout(function(){b.classList.remove('shake')},450)}
+  return ok;
+}
+function confirmOrder(){
+  if(!ck||ck.confirming)return;ck.confirming=true;
+  var btn=$('#ckConfirm');if(btn){btn.disabled=true;btn.innerHTML='<span class="spin"></span> Confirmando…'}
+  setTimeout(function(){
+    var t=totals(),now=Date.now();
+    var items=cartLines().map(function(l){var it={kind:l.kind,id:l.id,name:l.name,e:l.e,price:l.unit,qty:l.qty};if(l.contents)it.contents=l.contents;return it});
+    var o={id:uid(),code:'MD-'+(state.nextNo++),items:items,subtotal:t.sub,discount:t.discount,fee:t.fee,total:t.total,
+      placedAt:now,status:ck.ship==='now'?'express':'scheduled',stage:0,stageAt:{0:now},
+      flowStart:ck.ship==='now'?now:null,schedule:ck.ship==='later'?{date:ck.date,slot:ck.slot}:null,
+      address:ck.addr,silent:ck.silent,noContact:ck.noContact,deliveredAt:null,cancelledAt:null,
+      pay:{method:ck.pay,detail:{pix:'Pix aprovado',card:'Cartão final '+ck.card.num.replace(/\D/g,'').slice(-4),cash:'Dinheiro'+(ck.change?' · troco para R$ '+ck.change:' · sem troco')}[ck.pay]}};
+    state.orders.unshift(o);state.cart=[];state.coupon=null;couponDraft='';
+    save();closeLayer('checkout');ck=null;
+    state.view='pedidos';renderAll();window.scrollTo({top:0,behavior:RM?'auto':'smooth'});
+    hearts(26);toast('Pedido '+o.code+' confirmado! 💗','ok','🎉');
+    ensureTicker();
+  },900);
+}
+
+function stageOf(o){var e=Date.now()-o.flowStart;return e<B1?0:e<B2?1:e<FLOW?2:3}
+function ensureTicker(){
+  var act=state.orders.some(function(o){return o.status==='express'});
+  if(act&&!tick){tick=setInterval(onTick,400);onTick()}
+  else if(!act&&tick){clearInterval(tick);tick=null}
+  renderPill();renderBadges();
+}
+function getPath(id){
+  var c=pathCache[id];
+  if(!c||!c.el.isConnected){
+    var el=document.querySelector('[data-route="'+id+'"]');
+    if(el){try{c=pathCache[id]={el:el,len:el.getTotalLength()}}catch(e){delete pathCache[id];return null}}
+    else{delete pathCache[id];return null}
+  }
+  return c;
+}
+function updateLive(o){
+  var e=Date.now()-o.flowStart,p=clamp(e/FLOW,0,1);
+  $$('[data-bar="'+o.id+'"]').forEach(function(b){b.style.width=(p*100)+'%'});
+  $$('[data-eta="'+o.id+'"]').forEach(function(t){t.textContent=etaText(o)});
+  $$('[data-prog="'+o.id+'"]').forEach(function(el){el.style.strokeDashoffset=String(100-p*100)});
+  var c=getPath(o.id);
+  if(c){try{var pt=c.el.getPointAtLength(c.len*p);
+    $$('[data-dot="'+o.id+'"]').forEach(function(d){d.setAttribute('transform','translate('+pt.x.toFixed(1)+','+pt.y.toFixed(1)+')')});
+  }catch(err){}}
+}
+function patchTrack(o){
+  $$('[data-track="'+o.id+'"]').forEach(function(el){el.innerHTML=trackInnerHTML(o)});
+  $$('[data-track-simple="'+o.id+'"]').forEach(function(el){el.innerHTML=simpleTrackHTML(o)});
+  var ha=$('#homeActive');if(ha&&o.status==='express')ha.innerHTML=homeActiveHTML(o);
+  delete pathCache[o.id];updateLive(o);
+}
+function onTick(){
+  var changed=false;
+  state.orders.forEach(function(o){
+    if(o.status!=='express')return;
+    var s=stageOf(o);
+    if(s===3){finalize(o);changed=true}
+    else{if(o.stage!==s){o.stage=s;o.stageAt[s]=Date.now();save();patchTrack(o)}updateLive(o)}
+  });
+  renderPill();
+  if(changed)ensureTicker();
+}
+function finalize(o){
+  o.status='delivered';o.stage=3;o.deliveredAt=Date.now();o.stageAt[3]=o.deliveredAt;save();
+  toast('Pedido '+o.code+' entregue! Confira tudo 💗','ok','🏠');hearts(12);
+  renderBadges();
+  if(state.view==='pedidos')renderView();
+  else if(state.view==='home'){var ha=$('#homeActive'),act=activeOrders();if(ha){if(act.length)ha.innerHTML=homeActiveHTML(act[0]);else ha.remove()}}
+  if(detailCtx&&detailCtx.type==='o'&&detailCtx.id===o.id&&isOpen('detail'))openOrder(o.id);
+}
+
+function openConfirm(opt){
+  confirmCb=opt.onOk;
+  $('#modalBody').innerHTML='<div style="text-align:center;padding:8px 4px">'
+  +'<div style="width:56px;height:56px;border-radius:50%;background:'+(opt.danger?'var(--danger-s)':'var(--pink-s)')+';display:grid;place-items:center;margin:0 auto 12px;color:'+(opt.danger?'var(--danger)':'var(--rose)')+'">'+icon(opt.danger?'alert':'help',26)+'</div>'
+  +'<b style="font-family:var(--serif);font-size:20px;color:var(--berry)">'+opt.title+'</b>'
+  +'<p class="sub" style="margin:8px 0 18px;line-height:1.55">'+opt.msg+'</p>'
+  +'<div style="display:flex;gap:10px"><button class="btn btn-g" style="flex:1" data-action="close-top">Voltar</button>'
+  +'<button class="btn '+(opt.danger?'btn-danger':'btn-p')+'" style="flex:1" data-action="modal-ok" data-autofocus>'+opt.okLabel+'</button></div></div>';
+  openLayer('modal');
+}
+function openNewCycle(){
+  var ph=getPhase();
+  $('#modalBody').innerHTML='<form data-form="newcycle" novalidate>'
+  +'<div style="text-align:center;margin-bottom:14px"><div style="font-size:38px">🌱</div>'
+  +'<b style="font-family:var(--serif);font-size:20px;color:var(--berry)">Iniciar novo ciclo</b>'
+  +'<p class="sub" style="margin-top:6px">O ciclo atual ('+esc(ph.label)+' · '+esc(ph.short)+') será arquivado no histórico.</p></div>'
+  +'<div class="seg" style="margin-bottom:12px" role="radiogroup" aria-label="Novo momento">'
+  +'<label><input type="radio" name="nc-mode" value="gest" checked><span>🤰 Nova gravidez</span></label>'
+  +'<label><input type="radio" name="nc-mode" value="baby"><span>👶 Novo bebê</span></label></div>'
+  +'<div class="field" id="nc-wrap-due"><label>Data prevista do parto</label><input class="inp" type="date" name="nc-due" value="'+iso(addD(today(),280))+'"></div>'
+  +'<div class="field" id="nc-wrap-birth" hidden><label>Nascimento do bebê</label><input class="inp" type="date" name="nc-birth" value="'+iso(today())+'" max="'+iso(today())+'"></div>'
+  +'<span class="f-err" id="ncErr" style="margin-top:8px">Confira a data informada.</span>'
+  +'<div style="display:flex;gap:10px;margin-top:16px"><button type="button" class="btn btn-g" style="flex:1" data-action="close-top">Voltar</button>'
+  +'<button type="submit" class="btn btn-p" style="flex:1">'+icon('spark',16)+' Começar ciclo</button></div></form>';
+  openLayer('modal');
+}
+function toast(msg,type,emoji,action){
+  type=type||'ok';emoji=emoji||'💗';
+  if(!state.prefs.notifs&&type==='ok'&&!action&&!/entregue|confirmado/i.test(msg))return;
+  var id='t'+(++toastN),el=document.createElement('div');
+  el.className='toast '+type;el.id=id;
+  el.innerHTML='<span class="ti">'+emoji+'</span><span class="tm">'+msg+'</span>'+(action?'<button class="ta" data-action="toast-act" data-id="'+id+'">'+action.label+'</button>':'')+'<button class="icon-btn" style="width:26px;height:26px;border:0" data-action="toast-close" data-id="'+id+'" aria-label="Fechar aviso">'+icon('x',13)+'</button>';
+  if(action)toastCb[id]=action.cb;
+  var box=$('#toasts');box.appendChild(el);
+  while(box.children.length>3)removeToast(box.children[0].id);
+  setTimeout(function(){removeToast(id)},action?6000:3600);
+}
+function removeToast(id){
+  var el=document.getElementById(id);if(!el)return;
+  delete toastCb[id];el.classList.add('out');setTimeout(function(){el.remove()},300);
+}
+function hearts(n){
+  if(RM)return;
+  var box=$('#hearts'),ems=['💗','💖','💜','✨','🌸'];
+  for(var i=0;i<n;i++){
+    var s=document.createElement('span');
+    s.textContent=ems[Math.floor(Math.random()*ems.length)];
+    s.style.left=(8+Math.random()*84)+'vw';
+    s.style.setProperty('--t',(2+Math.random()*1.6)+'s');
+    s.style.setProperty('--dl',(Math.random()*.5)+'s');
+    s.style.setProperty('--sx',(Math.random()*120-60)+'px');
+    s.style.setProperty('--rot',(Math.random()*360-180)+'deg');
+    s.style.fontSize=(14+Math.random()*16)+'px';
+    box.appendChild(s);
+    (function(el){setTimeout(function(){el.remove()},4300)})(s);
+  }
+}
+function showRecovery(){
+  if(recoveryShown)return;recoveryShown=true;
+  var d=document.createElement('div');d.className='recovery';d.setAttribute('role','alert');
+  d.innerHTML='<span style="font-size:20px">⚠️</span><span style="flex:1;min-width:160px"><b>Algo não carregou como esperado.</b><br><span class="sub">Recarregue a página ou limpe os dados salvos para restaurar a demonstração.</span></span>'
+  +'<button class="btn btn-s btn-sm" data-action="reload-app">Recarregar</button>'
+  +'<button class="btn btn-danger btn-sm" data-action="clear-storage">Limpar dados</button>';
+  document.body.appendChild(d);
+}
+window.addEventListener('error',function(){showRecovery()});
+window.addEventListener('unhandledrejection',function(){showRecovery()});
+
+function fallbackCopy(text,done){
+  try{var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+  document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();done()}
+  catch(e){toast('Não foi possível copiar automaticamente.','err','⚠️')}
+}
+function validMoment(mode,date){
+  if(!isDate(date))return 'Data obrigatória.';
+  var t=today();
+  if(mode==='gest'){var left=diffD(parseD(date),t);
+    if(left>280)return 'DPP muito distante (máx. 40 semanas).';
+    if(left<-14)return 'DPP passou há mais de 2 semanas — use “Mãe de bebê”.';
+  }else{var age=diffD(t,parseD(date));if(age<0)return 'Nascimento não pode ser no futuro.'}
+  return null;
+}
+function updateProfilePreview(){
+  var form=document.querySelector('[data-form="profile"]');if(!form)return;
+  var fd=new FormData(form),m=fd.get('mode');
+  var pv=$('#phasePreview');if(pv)pv.textContent=phasePreviewHTML(m,m==='gest'?fd.get('dueDate'):fd.get('birthDate'));
+}
+function refreshHomeActive(){
+  var ha=$('#homeActive'),act=activeOrders();
+  if(ha){if(act.length)ha.innerHTML=homeActiveHTML(act[0]);else ha.remove()}
+}
+
+document.addEventListener('click',function(e){
+  var t=e.target.closest?e.target.closest('[data-action],[data-nav]'):null;
+  if(!t)return;
+  if(t.dataset.nav){nav(t.dataset.nav);return}
+  var a=t.dataset.action,id=t.dataset.id,kind=t.dataset.kind;
+  switch(a){
+    case 'open-cart':renderCart();openLayer('cart');break;
+    case 'close-top':closeTop();break;
+    case 'add':addToCart(kind,id,1);flyPlus(t);if(kind==='k'){toast('Kit adicionado à sacola 🎁','ok','🎁');if(isOpen('detail'))closeTop()}break;
+    case 'inc':setLineQty(kind,id,lineQty(kind,id)+1);break;
+    case 'dec':setLineQty(kind,id,lineQty(kind,id)-1);break;
+    case 'remove-line':setLineQty(kind,id,0);break;
+    case 'move-line':{var i=+t.dataset.idx,d=+t.dataset.dir,j=i+d;
+      if(j<0||j>=state.cart.length)break;
+      var x=state.cart.splice(i,1)[0];state.cart.splice(j,0,x);save();renderCart();break}
+    case 'apply-coupon':{var c=norm(couponDraft).toUpperCase().trim();
+      if(c===COUPON||c==='FRETEGRATIS'){state.coupon=c;couponDraft='';save();renderCart();toast('Cupom aplicado! 🎉','ok','🏷️')}
+      else{var err=$('#coupErr');if(err){err.classList.add('show');var row=t.closest('.coup-row');if(row){row.classList.add('shake');setTimeout(function(){row.classList.remove('shake')},450)}}}break}
+    case 'remove-coupon':state.coupon=null;save();renderCart();break;
+    case 'cart-explore':closeTop();nav('loja');break;
+    case 'checkout':openCheckout();break;
+    case 'ck-back':if(!ck)break;if(ck.step===1){closeLayer('checkout');renderCart();openLayer('cart')}else{ck.step--;renderCheckout()}break;
+    case 'ck-next':if(!ck)break;if(ck.step===1){if(validateStep1()){ck.step=2;renderCheckout()}}else if(ck.step===2){if(validateStep2()){ck.step=3;renderCheckout()}}break;
+    case 'ck-toggle':if(ck){ck[t.dataset.key]=!ck[t.dataset.key];t.setAttribute('aria-checked',String(ck[t.dataset.key]))}break;
+    case 'confirm-order':confirmOrder();break;
+    case 'copy-pix':{var code=pixCode(totals().total);
+      var done=function(){toast('Código Pix copiado! 📋','ok','📋')};
+      if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(code).then(done).catch(function(){fallbackCopy(code,done)});
+      else fallbackCopy(code,done);break}
+    case 'open-product':openProduct(id);break;
+    case 'open-kit':openKit(id);break;
+    case 'open-order':openOrder(id);break;
+    case 'd-inc':case 'd-dec':{dQty=clamp(dQty+(a==='d-inc'?1:-1),1,99);
+      var dq=$('#dQty');if(dq)dq.textContent=dQty;
+      if(detailCtx){var pp=prod(detailCtx.id),dt=$('#dTot');if(pp&&dt)dt.textContent=fmt(pp.price*dQty)}break}
+    case 'd-add':{addToCart(kind,id,dQty);var b=$('#dAdd');if(b){var old=b.innerHTML;
+      b.innerHTML=icon('check',17)+' Adicionado!';b.disabled=true;
+      setTimeout(function(){if(b.isConnected){b.innerHTML=old;b.disabled=false}},1200)}break}
+    case 'reorder':{var o=null;for(var qi=0;qi<state.orders.length;qi++){if(state.orders[qi].id===id){o=state.orders[qi];break}}
+      if(!o)break;
+      o.items.forEach(function(i){var exists=i.kind==='p'?!!prod(i.id):!!kit(i.id);if(exists)addToCart(i.kind,i.id,i.qty)});
+      if(isOpen('detail'))closeTop();renderCart();openLayer('cart');toast('Itens do pedido '+o.code+' na sacola 💗','ok','🔁');break}
+    case 'cancel-order':{var oc=null;for(var ci=0;ci<state.orders.length;ci++){if(state.orders[ci].id===id){oc=state.orders[ci];break}}
+      if(!oc)break;
+      openConfirm({title:'Cancelar pedido?',msg:'O pedido <b class="num">'+esc(oc.code)+'</b> será cancelado e o pagamento estornado em até 2 dias úteis (simulação).',okLabel:'Cancelar pedido',danger:true,onOk:function(){
+        oc.prevStatus=oc.status;oc.status='cancelled';oc.cancelledAt=Date.now();save();
+        renderBadges();if(state.view==='pedidos')renderView();else if(state.view==='home')refreshHomeActive();
+        if(detailCtx&&detailCtx.type==='o'&&detailCtx.id===oc.id&&isOpen('detail'))openOrder(oc.id);
+        ensureTicker();
+        toast('Pedido cancelado.','warn','🗑️',{label:'Desfazer',cb:function(){
+          oc.status=oc.prevStatus||'express';
+          if(oc.status==='express'&&oc.flowStart)oc.flowStart+=Date.now()-oc.cancelledAt;
+          oc.cancelledAt=null;save();renderBadges();
+          if(state.view==='pedidos'||state.view==='home')renderView();
+          ensureTicker();toast('Cancelamento desfeito 💗','ok','↩️')}});
+      }});break}
+    case 'anticipate':{var oa=null;for(var ai=0;ai<state.orders.length;ai++){if(state.orders[ai].id===id){oa=state.orders[ai];break}}
+      if(!oa)break;
+      oa.status='express';oa.flowStart=Date.now();oa.stage=0;oa.stageAt={0:Date.now()};save();
+      if(state.view==='pedidos')renderView();ensureTicker();toast('Entrega antecipada! Preparando agora 🛵','ok','⚡');break}
+    case 'help-order':toast('Suporte 24h: (11) 4002-8922 · estamos aqui 💬','ok','💬');break;
+    case 'go-orders':nav('pedidos');break;
+    case 'quick':{var q=t.dataset.q;state.filters={cat:'all',pt:'all',fit:false,sort:'rel',q:''};
+      if(q==='farmacia')state.filters.cat='farmacia';
+      if(q==='comer')state.filters.cat='alimentacao';
+      if(q==='enxoval')state.filters.cat='maternidade';
+      if(q==='fraldas'){state.filters.q='fralda';$('#searchInp').value='fralda'}else $('#searchInp').value='';
+      nav('loja');break}
+    case 'partner-filter':state.filters.cat='all';state.filters.pt=id;state.filters.q='';$('#searchInp').value='';nav('loja');break;
+    case 'cat':state.filters.cat=id;save();renderView();break;
+    case 'fit':{var ph=getPhase();
+      if(!ph.key){toast('Atualize seu ciclo para usar este filtro.','warn','💗');break}
+      state.filters.fit=!state.filters.fit;save();renderView();break}
+    case 'clear-filters':state.filters={cat:'all',pt:'all',fit:false,sort:'rel',q:''};$('#searchInp').value='';save();renderView();break;
+    case 'ofilter':state.orderFilter=id;save();renderView();break;
+    case 'kfilter':state.kfilter=id;save();renderView();break;
+    case 'rec-scroll':{var r=$('#recRow');if(r)r.scrollBy({left:+t.dataset.dir*360,behavior:RM?'auto':'smooth'});break}
+    case 'hero-kits':state.kfilter='fit';nav('kits');break;
+    case 'pref':{var k=t.dataset.key;state.prefs[k]=!state.prefs[k];t.setAttribute('aria-checked',String(state.prefs[k]));save();
+      if(k==='recs')renderChip();
+      if(k==='notifs'&&state.prefs.notifs)toast('Notificações ativadas 🔔','ok','🔔');break}
+    case 'new-cycle':openNewCycle();break;
+    case 'reset-data':openConfirm({title:'Restaurar demonstração?',msg:'Perfil, sacola e pedidos voltarão aos dados de exemplo. Esta ação não pode ser desfeita.',okLabel:'Restaurar',danger:true,onOk:function(){
+      try{localStorage.removeItem(KEY)}catch(err){}
+      state=seed();save();$('#searchInp').value='';renderAll();ensureTicker();toast('Dados de demonstração restaurados ✨','ok','✨')}});break;
+    case 'modal-ok':{var cb=confirmCb;confirmCb=null;closeLayer('modal');if(cb)cb();break}
+    case 'toast-act':{var tcb=toastCb[id];removeToast(id);if(tcb)tcb();break}
+    case 'toast-close':removeToast(id);break;
+    case 'reload-app':location.reload();break;
+    case 'clear-storage':try{localStorage.removeItem(KEY)}catch(err){}location.reload();break;
+  }
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){closeTop();return}
+  if(e.key==='/'&&!stack.length&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();$('#searchInp').focus();return}
+  if((e.key==='Enter'||e.key===' ')&&document.activeElement.matches&&document.activeElement.matches('[role="button"][data-action]')){e.preventDefault();document.activeElement.click();return}
+  if(e.key==='Tab'&&stack.length){
+    var el=stack[stack.length-1].el;
+    var f=Array.prototype.slice.call(el.querySelectorAll('button,input,select,textarea,[tabindex]:not([tabindex="-1"])')).filter(function(x){return !x.disabled&&x.offsetParent!==null});
+    if(!f.length)return;
+    var first=f[0],last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+  }
+});
+document.addEventListener('input',function(e){
+  var inp=e.target.dataset?e.target.dataset.inp:null;if(!inp)return;
+  var v=e.target.value;
+  switch(inp){
+    case 'search':clearTimeout(searchT);searchT=setTimeout(function(){state.filters.q=v;
+      if(state.view!=='loja'){state.view='loja';renderView()}else renderLojaResults();
+    },120);break;
+    case 'coupon':couponDraft=v;break;
+    case 'oq':state.oq=v;renderOrderList();break;
+    case 'cc-num':{if(!ck)break;var d=v.replace(/\D/g,'').slice(0,16);e.target.value=d.replace(/(\d{4})(?=\d)/g,'$1 ');ck.card.num=e.target.value;break}
+    case 'cc-name':if(ck)ck.card.name=v;break;
+    case 'cc-exp':{if(!ck)break;var d2=v.replace(/\D/g,'').slice(0,4);e.target.value=d2.length>2?d2.slice(0,2)+'/'+d2.slice(2):d2;ck.card.exp=e.target.value;break}
+    case 'cc-cvv':if(ck){e.target.value=v.replace(/\D/g,'').slice(0,4);ck.card.cvv=e.target.value}break;
+    case 'ck-change':if(ck)ck.change=v;break;
+    case 'phone':{var dp=v.replace(/\D/g,'').slice(0,11);
+      e.target.value=dp.length>6?'('+dp.slice(0,2)+') '+dp.slice(2,7)+'-'+dp.slice(7):dp.length>2?'('+dp.slice(0,2)+') '+dp.slice(2):dp;break}
+  }
+});
+document.addEventListener('change',function(e){
+  var n=e.target.name,inp=e.target.dataset?e.target.dataset.inp:null;
+  if(inp==='sort'){state.filters.sort=e.target.value;save();renderLojaResults();return}
+  if(inp==='partner'){state.filters.pt=e.target.value;save();renderLojaResults();return}
+  if(inp==='ck-date'){if(ck)ck.date=e.target.value;return}
+  if(inp==='ck-slot'){if(ck)ck.slot=e.target.value;return}
+  if(n==='ck-ship'){if(ck){ck.ship=e.target.value;renderCheckout()}return}
+  if(n==='ck-pay'){if(ck){ck.pay=e.target.value;renderCheckout()}return}
+  if(n==='mode'){var m=e.target.value;
+    var wd=$('#wrap-due'),wb=$('#wrap-birth');if(wd)wd.hidden=m!=='gest';if(wb)wb.hidden=m!=='baby';updateProfilePreview();return}
+  if(e.target.id==='pf-due'||e.target.id==='pf-birth'){updateProfilePreview();return}
+  if(n==='nc-mode'){var m2=e.target.value;var a=$('#nc-wrap-due'),b=$('#nc-wrap-birth');if(a)a.hidden=m2!=='gest';if(b)b.hidden=m2!=='baby';return}
+});
+document.addEventListener('submit',function(e){
+  var f=e.target;
+  if(f.id==='searchForm'){e.preventDefault();return}
+  if(f.dataset&&f.dataset.form==='profile'){
+    e.preventDefault();
+    var fd=new FormData(f),ok=true;
+    function err(k,show){var el=f.querySelector('[data-err="'+k+'"]');if(el)el.classList.toggle('show',show);if(show)ok=false}
+    err('name',String(fd.get('name')).trim().length<2);
+    err('phone',String(fd.get('phone')).replace(/\D/g,'').length<10);
+    err('address',String(fd.get('address')).trim().length<8);
+    var mode=fd.get('mode'),date=mode==='gest'?fd.get('dueDate'):fd.get('birthDate');
+    var vErr=validMoment(mode,date);
+    var de=f.querySelector('[data-err="date"]');
+    if(vErr){de.textContent=vErr;de.classList.add('show');ok=false}else de.classList.remove('show');
+    if(!ok){f.classList.add('shake');setTimeout(function(){f.classList.remove('shake')},450);toast('Confira os campos destacados.','err','⚠️');return}
+    state.profile.name=String(fd.get('name')).trim();
+    state.profile.phone=String(fd.get('phone'));
+    state.profile.address=String(fd.get('address')).trim();
+    state.profile.mode=mode;
+    state.profile.dueDate=mode==='gest'?date:null;
+    state.profile.birthDate=mode==='baby'?date:null;
+    save();renderAll();hearts(10);toast('Cadastro atualizado 💗','ok','✅');return;
+  }
+  if(f.dataset&&f.dataset.form==='newcycle'){
+    e.preventDefault();
+    var fd2=new FormData(f),mode2=fd2.get('nc-mode'),date2=mode2==='gest'?fd2.get('nc-due'):fd2.get('nc-birth');
+    var vErr2=validMoment(mode2,date2),errEl=$('#ncErr');
+    if(vErr2){errEl.textContent=vErr2;errEl.classList.add('show');f.classList.add('shake');setTimeout(function(){f.classList.remove('shake')},450);return}
+    var ph=getPhase();
+    state.cycles.unshift({mode:ph.mode,label:ph.label+' · '+ph.short,ended:iso(today())});
+    state.profile.mode=mode2;
+    state.profile.dueDate=mode2==='gest'?date2:null;
+    state.profile.birthDate=mode2==='baby'?date2:null;
+    save();closeLayer('modal');renderAll();hearts(18);toast('Novo ciclo iniciado! 🌱','ok','🌱');return;
+  }
+});
+document.addEventListener('dragstart',function(e){
+  var l=e.target.closest?e.target.closest('.cline'):null;if(!l)return;
+  dragIdx=+l.dataset.idx;l.classList.add('dragging');
+  e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',String(dragIdx))}catch(err){}
+});
+document.addEventListener('dragover',function(e){
+  var l=e.target.closest?e.target.closest('.cline'):null;if(!l||dragIdx===null)return;
+  e.preventDefault();
+  $$('.cline').forEach(function(x){x.classList.remove('drop-hint')});
+  if(+l.dataset.idx!==dragIdx)l.classList.add('drop-hint');
+});
+document.addEventListener('drop',function(e){
+  var l=e.target.closest?e.target.closest('.cline'):null;if(!l||dragIdx===null)return;
+  e.preventDefault();
+  var j=+l.dataset.idx;
+  if(j!==dragIdx){var x=state.cart.splice(dragIdx,1)[0];state.cart.splice(j,0,x);save();renderCart()}
+  dragIdx=null;
+});
+document.addEventListener('dragend',function(){dragIdx=null;$$('.cline').forEach(function(x){x.classList.remove('dragging','drop-hint')})});
+window.addEventListener('scroll',function(){
+  if(scrollRaf)return;
+  scrollRaf=requestAnimationFrame(function(){
+    scrollRaf=null;var y=window.scrollY;
+    var tb=$('#topbar');if(tb)tb.classList.toggle('scrolled',y>8);
+    document.documentElement.style.setProperty('--sy',String(Math.min(y,900)));
+  });
+},{passive:true});
+
+function boot(){
+  try{state=load()||seed()}catch(e){state=seed()}
+  save();
+  buildNav();
+  try{renderAll()}
+  catch(e){
+    try{localStorage.removeItem(KEY)}catch(err){}
+    state=seed();
+    try{renderAll()}catch(e2){showRecovery()}
+  }
+  ensureTicker();
+  if(!state.welcomed){state.welcomed=true;save();
+    setTimeout(function(){toast('Bem-vinda ao '+BRAND+' 💗 Perfil de demonstração carregado — personalize em Perfil.','ok','🪺')},900);
+  }
+}
+try{boot()}catch(e){showRecovery()}
+})();
+</script>
+</body>
+</html>
